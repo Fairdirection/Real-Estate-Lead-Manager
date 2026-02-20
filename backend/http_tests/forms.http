@@ -1,0 +1,19 @@
+@baseUrl = http://localhost:3000/api/v1
+# Paste the token here after logging in if cookies are not working
+@authToken = YOUR_TOKEN_HERE
+
+### Create Form (Public)
+POST {{baseUrl}}/forms
+Content-Type: application/json
+
+{
+    "name": "John Doe",
+    "phone": "0123456789",
+    "provider": "Vodafone"
+}
+
+### Get All Forms (Protected)
+# The REST Client usually sends cookies automatically. 
+# If it fails, uncomment the Authorization header below:
+GET {{baseUrl}}/forms
+# Authorization: Bearer {{authToken}}
