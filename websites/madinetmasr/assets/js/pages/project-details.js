@@ -177,7 +177,7 @@ document.addEventListener("DOMContentLoaded", async function () {
         btn.textContent = 'جاري الإرسال...';
 
         try {
-          const response = await fetch("http://localhost:3000/api/v1/forms", {
+          const response = await fetch("https://seashell-koala-848874.hostingersite.com/api/v1/forms", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
@@ -189,9 +189,9 @@ document.addEventListener("DOMContentLoaded", async function () {
 
           if (response.ok) {
             if (window.showNotification) {
-              window.showNotification('تم استلام طلبك بنجاح!', 'success');
+              window.showNotification('بمجرد رؤية طلبك سيتم التواصل معك قريبا', 'success');
             } else {
-              alert('شكراً لك! تم استلام طلبك بنجاح.');
+              alert('بمجرد رؤية طلبك سيتم التواصل معك قريبا');
             }
             form.reset();
           } else {

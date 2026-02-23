@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3000/api/v1/forms';
+const API_URL = 'https://seashell-koala-848874.hostingersite.com/api/v1/forms';
 
 async function submitForm(data) {
     try {
@@ -13,7 +13,7 @@ async function submitForm(data) {
         const result = await response.json();
 
         if (response.ok) {
-            alert('تم استلام بياناتك بنجاح وسنتواصل معك قريباً');
+            alert('بمجرد رؤية طلبك سيتم التواصل معك قريبا');
             return true;
         } else {
             console.error('Submission failed:', result);

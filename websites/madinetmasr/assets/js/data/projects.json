@@ -4,11 +4,11 @@
         "name": "مشروع تاج سيتي القاهرة الجديدة",
         "location": "طريق السويس - أمام مطار القاهرة",
         "category": "residential",
-        "mainImage": "assets/images/photos_3/Taj City New Cairo.avif",
+        "mainImage": "assets/images/taj-city/taj_city-card.avif",
         "images": [
-            "assets/images/photos_3/Taj City New Cairo.avif",
-            "assets/images/photos_3/Taj-City-New-Cairo-تاج-سيتي-القاهرة-الجديدة.avif",
-            "assets/images/photos_3/تاج-سيتي-القاهرة-الجديدة-Taj-City-New-Cairo (144).avif"
+            "assets/images/taj-city/taj_city-card.avif",
+            "assets/images/taj-city/taj_city-card2.avif",
+            "assets/images/taj-city/taj_city-card3.webp"
         ],
         "description": "تاج سيتي هو واحد من أرقى المشاريع التي تجمع بين الرفاهية والخصوصية في موقع استراتيجي فريد. يتميز بتصميمه على الطراز الأوروبي وتوفير كافة الخدمات والمظاهر الحياتية المتكاملة.",
         "fullDescription": "كومباوند تاج سيتي taj city افضل كمبوند سكني تم إنشاؤه حتى وقتنا الحالي داخل القاهرة الجديدة وذلك لبناء أكثر من 60% من وحدات الكمبوند على الطراز الأوروبي وتوفير كافة الخدمات والمظاهر الحياتية المتكاملة بداخله. يمتد المشروع على مساحة ضخمة تبلغ 3.4 مليون متر مربع (حوالي 900 فدان)، حيث تم تخصيص النصيب الأكبر للمساحات الخضراء والخدمات الترفيهية.",
@@ -32,11 +32,11 @@
         "name": "مشروع سراي القاهرة الجديدة",
         "location": "القاهرة الجديدة - طريق السويس",
         "category": "residential",
-        "mainImage": "assets/images/photos_1/one.webp",
+        "mainImage": "assets/images/sarai/sarai01.jpeg",
         "images": [
-            "assets/images/photos_1/one.webp",
-            "assets/images/photos_1/two.webp",
-            "assets/images/photos_1/three.webp"
+            "assets/images/sarai/sarai01.jpeg",
+            "assets/images/sarai/sarai02.webp",
+            "assets/images/sarai/sarai03.webp"
         ],
         "description": "كمبوند سراي يمتد على مساحة ضخمة ويضم بحيرات صناعية ومساحات خضراء شاسعة بتصاميم مستوحاة من الطراز الإيطالي.",
         "fullDescription": "يمتد كمبوند سراي على مساحة 5.5 مليون متر مربع، ويتميز بتصميمه الفريد الذي يجمع بين الحداثة والطبيعة الخلابة. يضم المشروع أكبر بحيرة صناعية في القاهرة الجديدة، ويوفر بيئة سكنية متكاملة تضمن أعلى مستويات الرفاهية لسكانه.",
@@ -60,11 +60,11 @@
         "name": "كمبوند ذا بتروفلي المستقبل سيتي",
         "location": "مدينة المستقبل - القاهرة الجديدة",
         "category": "residential",
-        "mainImage": "assets/images/photos_2/bitrovaly.jpg",
+        "mainImage": "assets/images/petrofly/bitrovaly.webp",
         "images": [
-            "assets/images/photos_2/bitrovaly.jpg",
-            "assets/images/photos_1/one.webp",
-            "assets/images/photos_1/two.webp"
+            "assets/images/petrofly/bitrovaly.webp",
+            "assets/images/petrofly/bitrovaly02.webp",
+            "assets/images/petrofly/bitrovaly03.webp"
         ],
         "description": "أحدث مشاريع مدينة مصر في المستقبل سيتي، يتميز بتصميمات عصرية ومرافق متطورة وسط الطبيعة.",
         "fullDescription": "كمبوند ذا بتروفلي The Petrofly هو أحدث انطلاقة لشركة مدينة مصر في مدينة المستقبل. يمتد المشروع على مساحة 23 فداناً، وتم تصميمه ليكون ملاذاً هادئاً بعيداً عن صخب المدينة، مع تخصيص 80% من المساحة للمساحات الخضراء واللاندسكيب.",
@@ -82,5 +82,34 @@
             "delivery": "استلام خلال 4 سنوات"
         },
         "price": "مساحات تبدأ من 110 متر مربع"
+    },
+    {
+        "id": "talala",
+        "name": "مشروع تلالا نيو هليوبوليس",
+        "location": "نيو هليوبوليس - شرق القاهرة",
+        "category": "residential",
+        "mainImage": "assets/images/talal/talal.webp",
+        "images": [
+            "assets/images/talal/talal.webp",
+            "assets/images/talal/talal02.webp",
+            "assets/images/talal/talal03.webp",
+            "assets/images/talal/talal04.webp"
+        ],
+        "description": "كمبوند تلالا من أحدث مشاريع مدينة مصر في هليوبوليس الجديدة، يتميز بتصميمات فريدة ومساحات خضراء وبحيرات صناعية تشغل نسبة كبيرة من مساحته.",
+        "fullDescription": "كمبوند تلالا نيو هليوبوليس هو أحد أكبر المشاريع السكنية لشركة مدينة مصر. يمتد المشروع على مساحة 550 فدان، وتم تصميمه ليكون مجتمعاً عمرانياً متكاملاً. يتميز المشروع بتخصيص أكثر من 70% من مساحته للمساحات الخضراء واللاندسكيب والبحيرات الصناعية، بالإضافة إلى موقعه الاستراتيجي بالقرب من كبرى الطرق والمحاور الرئيسية.",
+        "features": [
+            "مساحات خضراء وبحيرات صناعية (70% من المساحة)",
+            "موقع استراتيجي في نيو هليوبوليس",
+            "تصميمات معمارية مستوحاة من الطراز الأوروبي",
+            "نادي رياضي واجتماعي",
+            "بوابات إلكترونية ونظام أمن وحراسة شامل"
+        ],
+        "specs": {
+            "area": "550 فدان",
+            "units": "شقق، دوبلكس، تاون هاوس، فيلات",
+            "payment": "مقدم يبدأ من 5% وتقسيط حتى 10 سنوات",
+            "delivery": "استلام خلال 4 سنوات"
+        },
+        "price": "أنظمة سداد مرنة وأسعار تنافسية"
     }
 ]

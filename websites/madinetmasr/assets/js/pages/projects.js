@@ -3,8 +3,13 @@ document.addEventListener("DOMContentLoaded", async function () {
   const projectsGrid = document.getElementById("projectsGrid");
   if (!projectsGrid) return;
 
+  const isPagesDir = window.location.pathname.includes('/pages/');
+  const dataPath = isPagesDir ? '../assets/js/data/projects.json' : './assets/js/data/projects.json';
+  const imgPathPrefix = isPagesDir ? '../' : './';
+  const projectDetailsPathPrefix = isPagesDir ? '' : 'pages/';
+
   try {
-    const response = await fetch('../assets/js/data/projects.json');
+    const response = await fetch(dataPath);
     const projectsData = await response.json();
 
     function renderProjects() {
@@ -13,7 +18,7 @@ document.addEventListener("DOMContentLoaded", async function () {
           (project) => `
                 <div class="project-card">
                     <div class="project-image-wrapper">
-                        <div class="project-image" style="background-image: url('../${project.mainImage}')"></div>
+                        <div class="project-image" style="background-image: url('${imgPathPrefix}${project.mainImage}')"></div>
                         <div class="project-badge">${project.specs.units.split(' ')[0]}</div>
                     </div>
                     <div class="project-info">
@@ -23,7 +28,7 @@ document.addEventListener("DOMContentLoaded", async function () {
                         <p class="description">${project.description}</p>
                         <div class="project-footer">
                             <p class="price">${project.price}</p>
-                            <a href="project-details.html?id=${project.id}" class="project-details-btn">عرض التفاصيل</a>
+                            <a href="${projectDetailsPathPrefix}project-details.html?id=${project.id}" class="project-details-btn">عرض التفاصيل</a>
                         </div>
                     </div>
                 </div>

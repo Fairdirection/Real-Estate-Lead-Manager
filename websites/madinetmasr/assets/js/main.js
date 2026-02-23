@@ -27,26 +27,6 @@ async function initApp(basePath = '.') {
     console.error("Error loading countries:", error);
   }
   /* =====================
-     MOBILE MENU TOGGLE
-     ===================== */
-  const mobileToggle = document.getElementById("mobileToggle");
-  const nav = document.querySelector(".nav");
-
-  if (mobileToggle) {
-    mobileToggle.addEventListener("click", function () {
-      nav.classList.toggle("active");
-    });
-
-    // Close menu when a link is clicked
-    const navLinks = nav.querySelectorAll(".nav-link");
-    navLinks.forEach((link) => {
-      link.addEventListener("click", function () {
-        nav.classList.remove("active");
-      });
-    });
-  }
-
-  /* =====================
      SMOOTH SCROLL ANCHOR LINKS
      ===================== */
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
@@ -238,32 +218,27 @@ async function initApp(basePath = '.') {
      FORM SUBMISSION HANDLERS
      ===================== */
 
-  function showNotification(message, type = 'success') {
-    // Remove existing notification if any
-    const existing = document.querySelector('.custom-notification');
-    if (existing) existing.remove();
+  window.showNotification = function (message, type = 'success') {
+    let bgColor = type === 'success' ? "linear-gradient(to right, #00b09b, #96c93d)" : "linear-gradient(to right, #ff5f6d, #ffc371)";
 
-    const notification = document.createElement('div');
-    notification.className = `custom-notification ${type}`;
+    Toastify({
+      text: message,
+      duration: 4000,
+      close: true,
+      gravity: "top", // `top` or `bottom`
+      position: "left", // `left`, `center` or `right`
+      stopOnFocus: true, // Prevents dismissing of toast on hover
+      style: {
+        background: bgColor,
+        fontFamily: "'Cairo', sans-serif",
+        fontSize: "16px",
+        borderRadius: "8px",
+        padding: "12px 20px"
+      }
+    }).showToast();
+  };
 
-    const icon = type === 'success' ? '<i class="fas fa-check"></i>' : '<i class="fas fa-exclamation-circle"></i>';
-
-    notification.innerHTML = `
-      <div class="notification-icon">${icon}</div>
-      <span>${message}</span>
-    `;
-
-    document.body.appendChild(notification);
-
-    // Trigger animation
-    setTimeout(() => notification.classList.add('show'), 100);
-
-    // Remove after delay
-    setTimeout(() => {
-      notification.classList.remove('show');
-      setTimeout(() => notification.remove(), 500);
-    }, 4000);
-  }
+  const showNotification = window.showNotification;
 
   async function handleFormSubmit(container, nameInput, phoneCode, phoneInput, submitBtn) {
     const name = nameInput.value.trim();
@@ -288,7 +263,7 @@ async function initApp(basePath = '.') {
     submitBtn.textContent = "جاري الإرسال...";
 
     try {
-      const response = await fetch("http://localhost:3000/api/v1/forms", {
+      const response = await fetch("https://seashell-koala-848874.hostingersite.com/api/v1/forms", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -299,7 +274,7 @@ async function initApp(basePath = '.') {
       const data = await response.json();
 
       if (response.ok) {
-        showNotification(`شكراً ${name}! تم استلام طلبك بنجاح.`, "success");
+        showNotification("بمجرد رؤية طلبك سيتم التواصل معك قريبا", "success");
         nameInput.value = "";
         phoneInput.value = "";
       } else {
@@ -314,45 +289,42 @@ async function initApp(basePath = '.') {
     }
   }
 
-  // Hero Form Handler (Index Page)
-  const heroFormContainer = document.querySelector(".contact-form-box");
-  if (heroFormContainer) {
-    const nameInput = heroFormContainer.querySelector(".form-input");
-    const phoneCode = heroFormContainer.querySelector(".phone-code");
-    const phoneInput = heroFormContainer.querySelector(".phone-input");
-    const submitBtn = heroFormContainer.querySelector(".btn-submit");
+  // Universal Form Handler (Covers Index and Contact Pages)
+  const allForms = document.querySelectorAll(".contact-form-box, .contact-page-form");
+  allForms.forEach(formContainer => {
+    const isPageForm = formContainer.classList.contains('contact-page-form');
+
+    const nameInput = isPageForm
+      ? formContainer.querySelector('input[type="text"]')
+      : formContainer.querySelector(".form-input");
+
+    const phoneCode = isPageForm
+      ? formContainer.querySelector('select')
+      : formContainer.querySelector(".phone-code");
+
+    const phoneInput = isPageForm
+      ? formContainer.querySelector('input[type="tel"]')
+      : formContainer.querySelector(".phone-input");
+
+    const submitBtn = isPageForm
+      ? formContainer.querySelector('button[type="submit"]')
+      : formContainer.querySelector(".btn-submit");
 
     if (phoneCode) {
       phoneCode.innerHTML = countryOptionsHTML;
     }
 
     if (nameInput && phoneCode && phoneInput && submitBtn) {
-      submitBtn.addEventListener("click", (e) => {
+      const triggerEvent = isPageForm ? "submit" : "click";
+
+      const eventTarget = isPageForm ? formContainer : submitBtn;
+
+      eventTarget.addEventListener(triggerEvent, (e) => {
         e.preventDefault();
-        handleFormSubmit(heroFormContainer, nameInput, phoneCode, phoneInput, submitBtn);
+        handleFormSubmit(formContainer, nameInput, phoneCode, phoneInput, submitBtn);
       });
     }
-  }
-
-  // Contact Page Form Handler
-  const contactPageForm = document.querySelector(".contact-page-form");
-  if (contactPageForm) {
-    const nameInput = contactPageForm.querySelector('input[type="text"]');
-    const phoneCode = contactPageForm.querySelector('select');
-    const phoneInput = contactPageForm.querySelector('input[type="tel"]');
-    const submitBtn = contactPageForm.querySelector('button[type="submit"]');
-
-    if (phoneCode) {
-      phoneCode.innerHTML = countryOptionsHTML;
-    }
-
-    if (nameInput && phoneCode && phoneInput && submitBtn) {
-      contactPageForm.addEventListener("submit", (e) => {
-        e.preventDefault();
-        handleFormSubmit(contactPageForm, nameInput, phoneCode, phoneInput, submitBtn);
-      });
-    }
-  }
+  });
 
   /* =====================
      PROJECT FILTER DROPDOWN

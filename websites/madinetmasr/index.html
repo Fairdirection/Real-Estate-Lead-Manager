@@ -4,14 +4,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>مدينة نصر للإسكان والتعمير</title>
-  <!-- add icon -->
+  <title>مدينة مصر للإسكان والتعمير</title>
+  <link rel="preload" href="assets/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" href="assets/webfonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" href="assets/webfonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" as="image" href="assets/images/main-page/hero.webp" fetchpriority="high">
   <link rel="icon" href="assets/images/logo.png.webp" type="image/x-icon" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/vendor/all.min.css" />
+  <link rel="stylesheet" href="assets/css/vendor/toastify.min.css">
+  <link rel="stylesheet" href="assets/css/vendor/google-fonts.css">
   <link rel="stylesheet" href="assets/css/style.css" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap"
-    rel="stylesheet" />
 </head>
 
 <body>
@@ -77,9 +79,9 @@
     <div class="container">
       <div class="company-info-grid">
         <div class="company-info-content">
-          <h2>شركة مدينة نصر للإسكان والتعمير</h2>
+          <h2>شركة مدينة مصر للإسكان والتعمير</h2>
           <p>
-            تعد شركة مدينة نصر للإسكان والتعمير من كبرى الشركات العقارية في
+            تعد شركة مدينة مصر للإسكان والتعمير من كبرى الشركات العقارية في
             مصر المعروفة بالخبرات العالية في مجال العقارات منذ أن تأسست عام
             1959 م وانطلقت في رحلتها لتطوير 5.4 مليون متر مربع من الأراضي، وقد
             كانت رحلة ناجحة للغاية وذلك لقيام الشركة بتطوير المشاريع الرئيسية
@@ -100,15 +102,15 @@
       <div class="development-grid">
         <div class="development-carousel">
           <div class="carousel-container">
-            <button class="carousel-btn prev-btn">‹</button>
+            <button class="carousel-btn prev-btn"><i class="fa-solid fa-chevron-right"></i></button>
             <div class="carousel-images">
-              <img src="assets/images/photos_1/one.webp" alt="Property" class="carousel-image active" />
-              <img src="assets/images/photos_1/two.webp" alt="Property" class="carousel-image" />
-              <img src="assets/images/photos_1/three.webp" alt="Property" class="carousel-image" />
-              <img src="assets/images/photos_1/four.webp" alt="Property" class="carousel-image" />
-              <img src="assets/images/photos_1/five.webp" alt="Property" class="carousel-image" />
+              <img src="assets/images/main-page/carousel_1.webp" alt="Property" class="carousel-image active" />
+              <img src="assets/images/main-page/carousel_2.webp" alt="Property" class="carousel-image" />
+              <img src="assets/images/main-page/carousel-3.webp" alt="Property" class="carousel-image" />
+              <img src="assets/images/main-page/carousel-4.webp" alt="Property" class="carousel-image" />
+              <img src="assets/images/main-page/carousel-5.webp" alt="Property" class="carousel-image" />
             </div>
-            <button class="carousel-btn next-btn">›</button>
+            <button class="carousel-btn next-btn"><i class="fa-solid fa-chevron-left"></i></button>
           </div>
           <div class="carousel-dots">
             <span class="dot active"></span>
@@ -117,7 +119,7 @@
             <span class="dot"></span>
             <span class="dot"></span>
           </div>
-          <button class="book-now-btn" aria-label="احجز وحدتك الآن">
+          <button class="book-now-btn" aria-label="احجز وحدتك الآن" onclick="window.location.href='pages/contact.html'">
             احجز وحدتك الآن
           </button>
         </div>
@@ -170,7 +172,7 @@
         <!-- Sarai -->
         <div class="project-card">
           <div class="project-image-wrapper">
-            <div class="project-image" style="background-image: url('assets/images/photos_1/one.webp')"></div>
+            <div class="project-image" style="background-image: url('assets/images/sarai/sarai01.jpeg')"></div>
             <div class="project-badge">سكني</div>
           </div>
           <div class="project-info">
@@ -187,7 +189,7 @@
         <!-- Taj City -->
         <div class="project-card">
           <div class="project-image-wrapper">
-            <div class="project-image" style="background-image: url('assets/images/photos_3/Taj City New Cairo.avif')">
+            <div class="project-image" style="background-image: url('assets/images/taj-city/taj_city-card.avif')">
             </div>
             <div class="project-badge">الأكثر طلباً</div>
           </div>
@@ -205,7 +207,7 @@
         <!-- Petrofly -->
         <div class="project-card">
           <div class="project-image-wrapper">
-            <div class="project-image" style="background-image: url('assets/images/photos_2/bitrovaly.jpg')"></div>
+            <div class="project-image" style="background-image: url('assets/images//petrofly/bitrovaly.webp')"></div>
             <div class="project-badge">جديد</div>
           </div>
           <div class="project-info">
@@ -215,6 +217,23 @@
             <div class="project-footer">
               <p class="price">تواصل للمساحات</p>
               <a href="pages/project-details.html?id=petrofly" class="project-details-btn">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Talala -->
+        <div class="project-card">
+          <div class="project-image-wrapper">
+            <div class="project-image" style="background-image: url('assets/images/talal/talal.webp')"></div>
+            <div class="project-badge">أحدث المشاريع</div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">نيو هليوبوليس</div>
+            <h3>مشروع تلالا نيو هليوبوليس</h3>
+            <p class="location"><i class="fas fa-map-marker-alt"></i> نيو هليوبوليس - شرق القاهرة</p>
+            <div class="project-footer">
+              <p class="price">أنظمة سداد مرنة</p>
+              <a href="pages/project-details.html?id=talala" class="project-details-btn">عرض التفاصيل</a>
             </div>
           </div>
         </div>
@@ -240,59 +259,60 @@
   <section class="taj-city-section">
     <div class="container">
       <div class="taj-city-grid">
-        <div class="taj-city-carousel">
+        <div class="taj-city-carousel-wrapper">
           <div class="taj-carousel-container">
-            <button class="taj-carousel-btn taj-prev-btn">‹</button>
+            <button class="taj-carousel-btn taj-prev-btn"><i class="fa-solid fa-chevron-right"></i></button>
             <div class="taj-carousel-images">
-              <img src="assets/images/photos_3/Taj City New Cairo.avif" alt="Taj City Map"
-                class="taj-carousel-image active" width="180" height="120" />
-              <img src="assets/images/photos_3/Taj-City-New-Cairo-تاج-سيتي-القاهرة-الجديدة.avif" alt="Taj City Map"
-                class="taj-carousel-image" width="180" height="120" />
-              <img src="assets/images/photos_3/تاج-سيتي-القاهرة-الجديدة-Taj-City-New-Cairo (144).avif"
-                alt="Taj City Map" class="taj-carousel-image" width="180" height="120" />
+              <img src="assets/images/main-page/main-taj.jpg" alt="Taj City Map" class="taj-carousel-image active"
+                width="180" height="120" />
+              <img src="assets/images/main-page/main-taj2.jpg" alt="Taj City Map" class="taj-carousel-image" width="180"
+                height="120" />
+              <img src="assets/images/main-page/main-taj3.jpg" alt="Taj City Map" class="taj-carousel-image" width="180"
+                height="120" />
             </div>
-            <button class="taj-carousel-btn taj-next-btn">›</button>
+            <button class="taj-carousel-btn taj-next-btn"><i class="fa-solid fa-chevron-left"></i></button>
           </div>
           <div class="taj-carousel-dots">
             <span class="taj-dot active"></span>
             <span class="taj-dot"></span>
             <span class="taj-dot"></span>
           </div>
-          <button class="taj-more-btn" aria-label="أثرنا المزيد">
-            أثرنا المزيد
-          </button>
         </div>
 
-        <div class="taj-city-content">
-          <h2>مشروع تاج سيتي القاهرة الجديدة</h2>
-          <p>
-            يعد تاج سيتي من أشهر المشروعات السكنية التي أنشأتها شركة مدينة نصر
-            للإسكان والتعمير في القاهرة الجديدة، ويقع على طريق السويس وبجانبه
-            الطريق الدائري في مقابل مطار القاهرة الدولي وبالقرب من قلب القاهرة
-            ومعظم الخدمات التي تحيط فيه. ويربط التجمع الخامس بمدينة نصر وهذا
-            الأمر فشجع كثيرًا لشرائك فيه لأنك ستكون قريب من جميع المناطق
-            الحيوية في مدينة القاهرة.
-          </p>
-
-          <div class="taj-info-box">
-            <div class="taj-bell-icon">🔔</div>
-            <p>
-              كما قامت شركة MNHD للإسكان والتعمير بتصميم المجمع بمساحة 3.4
-              مليون متر مربع أي ما يقرب من 900 فدان، بالإضافة إلى تخصيص جزء
-              كبير من مساحة المشروع للمساحات الخضراء والخدمات والمرافق، الأمر
-              الذي جعل العملاء يشعرون بروعة وطبيعة المكان والاستجمام التام
-              داخل هذا وحدتهم في تاج سيتي القاهرة الجديدة.
+        <div class="taj-city-content-wrapper">
+          <div class="taj-city-content-card">
+            <h2 class="taj-heading">مشروع تاج سيتي<br /><span>القاهرة الجديدة</span></h2>
+            <div class="taj-divider"></div>
+            <p class="taj-main-text">
+              يعد تاج سيتي من أشهر المشروعات السكنية التي أنشأتها شركة مدينة مصر
+              للإسكان والتعمير في القاهرة الجديدة، ويقع على طريق السويس وبجانبه
+              الطريق الدائري في مقابل مطار القاهرة الدولي وبالقرب من قلب القاهرة
+              ومعظم الخدمات التي تحيط فيه. ويربط التجمع الخامس بمدينة مصر وهذا
+              الأمر فشجع كثيرًا لشرائك فيه لأنك ستكون قريب من جميع المناطق
+              الحيوية في مدينة القاهرة.
             </p>
-          </div>
 
-          <div class="taj-description">
-            <p>
-              بالإضافة إلى ذلك، اهتمت شركة MNHD للإسكان والتعمير بطرح فئات
-              استثمارية داخل هذا الكمبوند السكني من أجل جذب الكثير، فهناك
-              لأصحاب المستثمرين في السوق العقاري المصري، حيث قدمت الشركة وحدات
-              سكنية وتجارية وإدارية ومحطة بمختلف المساحات حتى تلائب جميع
-              الأهداف الاستثمارية لجميع المستثمرين.
-            </p>
+            <ul class="taj-features-list">
+              <li>
+                <div class="icon-circle"><i class="fa-solid fa-leaf"></i></div>
+                <p>
+                  بتصميم مساحته 3.4 مليون متر مربع (900 فدان)، تم تخصيص جزء كبير
+                  للمساحات الخضراء والخدمات لتوفير أقصى درجات الاستجمام.
+                </p>
+              </li>
+              <li>
+                <div class="icon-circle"><i class="fa-solid fa-building-user"></i></div>
+                <p>
+                  فئات استثمارية متنوعة تشمل وحدات سكنية وتجارية وإدارية
+                  بمختلف المساحات لتلائم جميع المستثمرين.
+                </p>
+              </li>
+            </ul>
+
+            <button class="taj-more-btn-v2" aria-label="اكتشف تفاصيل المشروع">
+              <span>اكتشف تفاصيل المشروع</span>
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
           </div>
         </div>
       </div>
@@ -307,6 +327,7 @@
     <i class="fab fa-whatsapp"></i>
   </a>
 
+  <script type="text/javascript" src="assets/js/vendor/toastify.min.js"></script>
   <script type="module" src="assets/js/main.js"></script>
 </body>
 

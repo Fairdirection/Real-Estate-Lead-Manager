@@ -6,10 +6,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>تواصل معنا - مدينة مصر للإسكان والتعمير</title>
   <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" type="text/css" href="../assets/css/vendor/toastify.min.css">
   <link
-    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap"
+    href="../assets/css/vendor/google-fonts.css"
     rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="../assets/css/vendor/all.min.css" />
 </head>
 
 <body>
@@ -30,12 +31,7 @@
   <!-- Contact Section -->
   <section style="padding: 80px 0; background: var(--white)">
     <div class="container">
-      <div style="
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 60px;
-            margin-bottom: 60px;
-          ">
+      <div style="max-width: 800px; margin: 0 auto 60px;">
         <!-- Contact Form -->
         <div>
           <h2 style="
@@ -44,6 +40,7 @@
                 font-size: 2rem;
                 font-weight: 700;
                 letter-spacing: 0.5px;
+                text-align: center;
               ">
             تواصل معنا الآن
           </h2>
@@ -184,19 +181,24 @@
             </button>
           </form>
         </div>
+      </div>
 
-        <!-- Contact Info -->
-        <div>
-          <h2 style="color: var(--primary-dark); margin-bottom: 30px">
-            معلومات التواصل
-          </h2>
+      <!-- Contact Info -->
+      <div style="max-width: 1000px; margin: 0 auto;">
+        <h2 style="color: var(--primary-dark); margin-bottom: 30px; text-align: center;">
+          معلومات التواصل
+        </h2>
 
+        <div style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+              gap: 20px;
+            ">
           <div style="
                 background: var(--light-bg);
                 padding: 20px;
                 border-radius: 10px;
-                margin-bottom: 20px;
-                border-right: 4px solid var(--primary-accent);
+                border-bottom: 4px solid var(--primary-accent);
               ">
             <h3 style="color: var(--primary-dark); margin-bottom: 10px">
               العنوان
@@ -210,8 +212,7 @@
                 background: var(--light-bg);
                 padding: 20px;
                 border-radius: 10px;
-                margin-bottom: 20px;
-                border-right: 4px solid var(--primary-accent);
+                border-bottom: 4px solid var(--primary-accent);
               ">
             <h3 style="color: var(--primary-dark); margin-bottom: 10px">
               الهاتف
@@ -228,8 +229,7 @@
                 background: var(--light-bg);
                 padding: 20px;
                 border-radius: 10px;
-                margin-bottom: 20px;
-                border-right: 4px solid var(--primary-accent);
+                border-bottom: 4px solid var(--primary-accent);
               ">
             <h3 style="color: var(--primary-dark); margin-bottom: 10px">
               البريد الإلكتروني
@@ -246,7 +246,7 @@
                 background: var(--light-bg);
                 padding: 20px;
                 border-radius: 10px;
-                border-right: 4px solid var(--primary-accent);
+                border-bottom: 4px solid var(--primary-accent);
               ">
             <h3 style="color: var(--primary-dark); margin-bottom: 10px">
               ساعات العمل
@@ -508,7 +508,11 @@
     <i class="fab fa-whatsapp"></i>
   </a>
 
+  <script type="text/javascript" src="../assets/js/vendor/toastify.min.js"></script>
   <script type="module" src="../assets/js/main.js"></script>
 </body>
 
 </html>
+
+
+
