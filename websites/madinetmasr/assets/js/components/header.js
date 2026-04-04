@@ -1,27 +1,20 @@
 export function renderHeader(basePath = '.') {
   const isIndex = basePath === '.';
 
-  const getPath = (filename, isPage = false) => {
-    if (isIndex && isPage) return `pages/${filename}`;
-    if (!isIndex && isPage) return `${filename}`;
-    if (isIndex && !isPage) return `${filename}`;
-    if (!isIndex && !isPage) return `../${filename}`;
-  };
-
   const headerHtml = `
     <header class="header">
       <div class="container">
         <div class="header-content">
           <div class="logo">
-            <a href="${getPath('index.html', false)}">
-              <img src="${getPath('assets/images/logo.png.webp', false)}" alt="MNHD Logo" />
+            <a href="${basePath}/">
+              <img src="${basePath}/assets/images/logo.png.webp" alt="MNHD Logo" width="80" height="80" />
             </a>
           </div>
           <nav class="nav">
-            <a href="${getPath('index.html', false)}" class="nav-link">الصفحة الرئيسية</a>
-            <a href="${getPath('projects.html', true)}" class="nav-link">مشاريعنا</a>
-            <a href="${getPath('about.html', true)}" class="nav-link">من نحن</a>
-            <a href="${getPath('contact.html', true)}" class="nav-link contact-link">تواصل معانا</a>
+            <a href="${basePath}/" class="nav-link">الصفحة الرئيسية</a>
+            <a href="${basePath}/projects.html" class="nav-link">مشاريعنا</a>
+            <a href="${basePath}/about.html" class="nav-link">من نحن</a>
+            <a href="${basePath}/contact.html" class="nav-link contact-link">تواصل معانا</a>
           </nav>
           <button class="mobile-toggle" id="mobileToggle">☰</button>
         </div>

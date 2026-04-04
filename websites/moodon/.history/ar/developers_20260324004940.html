@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المطورين العقاريين | رأس الحكمة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0B1B3D',
+                            darker: '#060F25',
+                            gold: '#C5A365',
+                            turquoise: '#2BAEBC',
+                            sky: '#E0F2FE',
+                            sand: '#E8DCC2',
+                            muted: '#A3B8CC'
+                        }
+                    },
+                    fontFamily: { sans: ['Cairo', 'sans-serif'], serif: ['Amiri', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/custom.css">
+</head>
+<body class="bg-brand-dark text-white font-sans antialiased overflow-x-hidden pt-24 min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 py-6 bg-brand-darker/95 backdrop-blur-md border-b border-white/5 transition-all">
+        <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <svg class="w-6 h-6 text-brand-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="square" stroke-width="1.5" d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h3m10-11v10a1 1 0 01-1 1h-3m-6 0V11a1 1 0 011-1h2a1 1 0 011 1v9"/></svg>
+                <span class="font-serif font-bold text-xl tracking-wide text-white">رأس الحكمة</span>
+            </a>
+            <div class="hidden md:flex gap-8">
+                <a href="properties/index.html" class="text-sm tracking-widest text-white/80 hover:text-brand-gold transition-colors">الوحدات</a>
+                <a href="developers.html" class="text-sm tracking-widest text-brand-gold transition-colors">المطورين</a>
+                <a href="about.html" class="text-sm tracking-widest text-white/80 hover:text-brand-gold transition-colors">من نحن</a>
+                <a href="contact.html" class="text-sm tracking-widest text-white/80 hover:text-brand-gold transition-colors">تواصل معنا</a>
+            </div>
+            <a href="../en/developers.html" class="text-xs font-serif italic text-brand-gold border border-brand-gold/30 px-3 py-1 hover:bg-brand-gold/10">EN</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <section class="py-24 text-center reveal">
+            <h1 class="text-5xl md:text-6xl font-serif mb-6 text-white">المطورين العقاريين</h1>
+            <p class="text-brand-sky/70 font-light max-w-2xl mx-auto">القادة وصناع الرؤية الذين يشكلون مستقبل الريفيرا المصرية.</p>
+        </section>
+
+        <section class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 pb-32">
+            <div class="space-y-16">
+                <!-- Developer 1 -->
+                <div class="relative group h-[500px] overflow-hidden rounded-sm reveal">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 opacity-60" alt="إعمار">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-darker via-brand-darker/50 to-transparent"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-12 flex flex-col md:flex-row justify-between items-end">
+                        <div>
+                            <span class="text-brand-gold font-bold tracking-[0.3em] uppercase text-xs mb-4 block">مطور عالمي</span>
+                            <h2 class="text-5xl font-serif text-white mb-4">إعمار مصر</h2>
+                            <p class="text-brand-sky/90 font-light max-w-lg">صناع مشروع سول رأس الحكمة، يقدمون رفاهية لا تضاهى ومجتمعات متكاملة على ساحل البحر الأبيض المتوسط.</p>
+                        </div>
+                        <a href="properties/index.html" class="mt-6 md:mt-0 bg-white text-black font-bold text-sm px-8 py-3 tracking-widest uppercase hover:bg-brand-gold hover:text-white transition-colors">عرض المشاريع</a>
+                    </div>
+                </div>
+
+                <!-- Developer 2 -->
+                <div class="relative group h-[500px] overflow-hidden rounded-sm reveal">
+                    <img src="https://images.unsplash.com/photo-1613490908592-ca4b961c0287?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 opacity-60" alt="سوديك">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-darker via-brand-darker/50 to-transparent"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-12 flex flex-col md:flex-row justify-between items-end">
+                        <div>
+                            <span class="text-brand-gold font-bold tracking-[0.3em] uppercase text-xs mb-4 block">مجتمعات راقية</span>
+                            <h2 class="text-5xl font-serif text-white mb-4">سوديك</h2>
+                            <p class="text-brand-sky/90 font-light max-w-lg">مطورون حائزون على جوائز يجلبون نهجهم المتمحور حول الإنسان إلى شواطئ رأس الحكمة البكر.</p>
+                        </div>
+                        <a href="properties/index.html" class="mt-6 md:mt-0 bg-white text-black font-bold text-sm px-8 py-3 tracking-widest uppercase hover:bg-brand-gold hover:text-white transition-colors">عرض المشاريع</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

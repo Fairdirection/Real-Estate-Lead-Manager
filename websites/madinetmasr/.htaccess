@@ -1,0 +1,23 @@
+RewriteEngine On
+
+# 1. Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# 2. Redirect direct .html access to extensionless
+RewriteCond %{THE_REQUEST} \s/([^/.]+)\.html [NC]
+RewriteCond %{REQUEST_URI} !^/project-details\.html [NC]
+RewriteRule ^([^/.]+)\.html$ /$1 [R=301,L]
+
+# 3. Serve .html internally for extensionless requests
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^([^/]+)/?$ /$1.html [L]
+
+# 4. Route /[project-name] to project-details.html
+# Skip existing files/directories (like /assets or /dashboard)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+# Match /[project-name]
+RewriteRule ^([^/]+)/?$ /project-details.html?id=$1 [L,QSA]

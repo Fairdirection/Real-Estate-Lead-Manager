@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا | رأس الحكمة محفظة النخبة</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0B1B3D',
+                            darker: '#060F25',
+                            gold: '#C5A365',
+                            turquoise: '#2BAEBC',
+                            sky: '#E0F2FE',
+                            sand: '#E8DCC2',
+                            muted: '#A3B8CC'
+                        }
+                    },
+                    fontFamily: { sans: ['Cairo', 'sans-serif'], serif: ['Amiri', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/custom.css">
+</head>
+<body class="bg-brand-dark text-white font-sans tracking-tight min-h-screen flex flex-col">
+
+    <!-- Header (Transparent Light for dark bg) -->
+    <header class="w-full z-50 py-6 absolute top-0">
+        <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <a href="./index.html" class="flex items-center gap-3">
+                <svg class="w-6 h-6 text-brand-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="square" stroke-width="1.5" d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h3m10-11v10a1 1 0 01-1 1h-3m-6 0V11a1 1 0 011-1h2a1 1 0 011 1v9"/></svg>
+                <span class="font-serif font-bold text-xl tracking-wide text-white">رأس الحكمة</span>
+            </a>
+            <a href="./index.html" class="text-sm font-light text-white/70 hover:text-white uppercase tracking-widest flex items-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                العودة للرئيسية
+            </a>
+        </div>
+    </header>
+
+    <main class="flex-grow flex items-center pt-24 pb-12">
+        <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="flex flex-col lg:flex-row gap-16 lg:gap-24 items-center">
+                
+                <!-- Right Content (Arabic is RTL so this is visually right, DOM left) -->
+                <div class="lg:w-1/2 reveal">
+                    <span class="text-brand-gold text-xs font-bold tracking-[0.3em] uppercase mb-6 block">الاستشارات الخاصة</span>
+                    <h1 class="text-5xl md:text-7xl font-serif mb-8 leading-tight">تواصل مع <br/>التميز.</h1>
+                    <p class="text-brand-sky/70 font-light text-lg mb-12 max-w-lg leading-relaxed">يقدم فريقنا من خبراء النخبة إرشادات مخصصة وسرية لاقتناء عقارات ساحلية استثنائية في جميع أنحاء رأس الحكمة.</p>
+                    
+                    <div class="space-y-8">
+                        <div>
+                            <p class="text-xs uppercase tracking-[0.2em] text-brand-muted mb-2">مقر المبيعات</p>
+                            <p class="text-lg font-serif">كيلو 214، طريق الإسكندرية - مطروح،<br/>رأس الحكمة، مصر</p>
+                        </div>
+                        <div class="flex gap-12">
+                            <div>
+                                <p class="text-xs uppercase tracking-[0.2em] text-brand-muted mb-2">الخط المباشر</p>
+                                <a href="tel:+201000000000" class="text-lg font-serif hover:text-brand-gold transition-colors block text-left" dir="ltr">+20 100 000 0000</a>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase tracking-[0.2em] text-brand-muted mb-2">البريد الإلكتروني</p>
+                                <a href="mailto:vip@raselhekma.local" class="text-lg font-serif hover:text-brand-gold transition-colors">vip@raselhekma.local</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Left Form (Visually left in RTL) -->
+                <div class="lg:w-1/2 w-full reveal" style="transition-delay: 200ms;">
+                    <div class="bg-brand-darker p-8 md:p-12 border border-white/10 relative overflow-hidden">
+                        <!-- Decorative element -->
+                        <div class="absolute top-0 left-0 w-32 h-32 bg-brand-gold/10 rounded-full blur-3xl"></div>
+                        
+                        <div id="formSuccess" class="hidden absolute inset-0 bg-brand-darker flex flex-col items-center justify-center text-center p-8 z-10 transition-opacity">
+                            <div class="w-16 h-16 rounded-full border border-brand-gold flex items-center justify-center mb-6 text-brand-gold">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-width="1.5" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <h3 class="text-2xl font-serif text-white mb-2">تم تسجيل طلبك</h3>
+                            <p class="text-brand-sky/70 font-light">سيتواصل معك أحد مستشارينا في أقرب وقت.</p>
+                        </div>
+
+                        <form id="contactForm" class="space-y-8 relative z-0">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                <div class="relative">
+                                    <input type="text" id="firstName" required class="w-full bg-transparent border-b border-white/20 px-0 py-3 text-white placeholder-transparent focus:outline-none focus:border-brand-gold transition-colors peer">
+                                    <label for="firstName" class="absolute right-0 -top-3.5 text-xs text-brand-gold tracking-widest uppercase transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:text-brand-muted peer-placeholder-shown:top-3 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-brand-gold cursor-text">الاسم الأول *</label>
+                                </div>
+                                <div class="relative">
+                                    <input type="text" id="lastName" required class="w-full bg-transparent border-b border-white/20 px-0 py-3 text-white placeholder-transparent focus:outline-none focus:border-brand-gold transition-colors peer">
+                                    <label for="lastName" class="absolute right-0 -top-3.5 text-xs text-brand-gold tracking-widest uppercase transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:text-brand-muted peer-placeholder-shown:top-3 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-brand-gold cursor-text">اسم العائلة *</label>
+                                </div>
+                            </div>
+                            
+                            <div class="relative">
+                                <input type="tel" id="details" required class="w-full bg-transparent border-b border-white/20 px-0 py-3 text-white placeholder-transparent focus:outline-none focus:border-brand-gold transition-colors peer" dir="ltr" style="text-align: right;">
+                                <label for="details" class="absolute right-0 -top-3.5 text-xs text-brand-gold tracking-widest uppercase transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:text-brand-muted peer-placeholder-shown:top-3 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-brand-gold cursor-text">رقم الهاتف / الواتساب *</label>
+                            </div>
+
+                            <div class="relative">
+                                <select class="w-full bg-transparent border-b border-white/20 px-0 py-3 text-white focus:outline-none focus:border-brand-gold transition-colors appearance-none relative z-10 cursor-pointer pr-0 pl-6">
+                                    <option class="bg-brand-darker text-white">استفسار عام</option>
+                                    <option class="bg-brand-darker text-white">تفاصيل مشروع محدد</option>
+                                    <option class="bg-brand-darker text-white">ترتيب زيارة</option>
+                                </select>
+                                <svg class="w-4 h-4 text-brand-muted absolute left-0 top-4 z-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-width="1.5" d="M19 9l-7 7-7-7"/></svg>
+                            </div>
+
+                            <div class="pt-4">
+                                <button type="submit" class="w-full bg-brand-gold text-brand-dark font-medium text-sm py-4 uppercase tracking-[0.2em] hover:bg-white transition-colors duration-300">إرسال الطلب</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/forms.js"></script>
+</body>
+</html>

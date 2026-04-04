@@ -1,18 +1,21 @@
 import { renderHeader } from './components/header.js';
 import { renderFooter } from './components/footer.js';
 
-document.addEventListener("DOMContentLoaded", async function () {
-  // Determine if we are in a subdirectory (pages) or root
-  // Simple check: if path includes '/pages/', we need to go up one level
-  const isPagesDir = window.location.pathname.includes('/pages/');
-  const basePath = isPagesDir ? '..' : '.';
+document.addEventListener("DOMContentLoaded", function () {
+  // Use progressive loading to unblock the main thread early
+  requestAnimationFrame(async () => {
+    const isPagesDir = window.location.pathname.includes('/pages/');
+    const basePath = isPagesDir ? '..' : '.';
 
-  // Render Layout Components with correct base path
-  renderHeader(basePath);
-  renderFooter(basePath);
+    // Render Layout Components asynchronously
+    queueMicrotask(() => {
+      renderHeader(basePath);
+      renderFooter(basePath);
+    });
 
-  // Initialize Application Logic
-  await initApp(basePath);
+    // Initialize Application Logic smoothly
+    await initApp(basePath);
+  });
 });
 
 async function initApp(basePath = '.') {
@@ -46,17 +49,26 @@ async function initApp(basePath = '.') {
      ACTIVE NAV LINK
      ===================== */
   function setActiveNavLink() {
-    const currentPage = window.location.pathname.split("/").pop() || "index.html";
+    const currentPage = window.location.pathname.split("/").pop() || "";
     const navLinks = document.querySelectorAll(".nav-link");
 
     navLinks.forEach((link) => {
       link.classList.remove("active");
       const href = link.getAttribute("href");
 
-      // Handle empty path as index.html
-      if ((currentPage === "" || currentPage === "/") && href === "index.html") {
+      // Home page handle
+      if ((currentPage === "" || currentPage === "index.html") && (href === "/" || href === "index.html" || href === "../index.html")) {
         link.classList.add("active");
-      } else if (currentPage === href) {
+      }
+      // Other pages handle
+      else if (
+        currentPage === href ||
+        "/" + currentPage === href ||
+        "../" + currentPage === href ||
+        href === currentPage + ".html" ||
+        href === "/" + currentPage + ".html" ||
+        href === "../" + currentPage + ".html"
+      ) {
         link.classList.add("active");
       }
     });
@@ -79,47 +91,94 @@ async function initApp(basePath = '.') {
   }
 
   /* =====================
-     SCROLL ANIMATIONS
+     SCROLL ANIMATIONS (Fast & SEO-Friendly)
      ===================== */
-  function observeElements() {
+  function initScrollReveal() {
     const observerOptions = {
-      threshold: 0.1,
-      rootMargin: "0px 0px -100px 0px",
+      root: null,
+      rootMargin: "0px",
+      threshold: 0.15
     };
 
-    const observer = new IntersectionObserver(function (entries) {
-      entries.forEach((entry) => {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
         if (entry.isIntersecting) {
-          entry.target.style.animation = "fadeInUp 0.6s ease-out forwards";
+          entry.target.classList.add("is-revealed");
           observer.unobserve(entry.target);
         }
       });
     }, observerOptions);
 
-    // Add animation class to elements
-    document
-      .querySelectorAll(".project-card, .service-card, .stat-card, .office-card")
-      .forEach((el) => {
-        observer.observe(el);
-      });
+    // List of elements to animate smoothly
+    const elementsToReveal = document.querySelectorAll(`
+      .section-title, 
+      .hero-text, 
+      .project-card, 
+      .project-card-new, 
+      .service-card, 
+      .stat-card, 
+      .office-card, 
+      .info-box, 
+      .company-info-content, 
+      .development-content, 
+      .contact-info-wrapper, 
+      .contact-form-wrapper,
+      .spec-card,
+      .gallery-item
+    `);
+
+    // Add staggered delay for elements appearing in grids
+    elementsToReveal.forEach((el, index) => {
+      // Basic styling added via JS to not block CSS paint initially
+      el.classList.add('reveal-up');
+
+      // Delay computation for staggered effect mainly used for siblings
+      const delay = (index % 4) * 0.1;
+      el.style.setProperty('--reveal-delay', `${delay}s`);
+
+      revealObserver.observe(el);
+    });
+
+    // Specific scale reveal for main images
+    document.querySelectorAll('.company-info-logo img, .carousel-image.active, .hero-background').forEach((img) => {
+      img.classList.add('reveal-scale');
+      revealObserver.observe(img);
+    });
   }
 
-  // Add keyframes for fade-in animation
-  const style = document.createElement("style");
-  style.textContent = `
-      @keyframes fadeInUp {
-          from {
-              opacity: 0;
-              transform: translateY(30px);
-          }
-          to {
-              opacity: 1;
-              transform: translateY(0);
-          }
+  // Inject animation CSS dynamically (lightweight & avoids render blocking)
+  const styles = document.createElement("style");
+  styles.textContent = `
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s cubic-bezier(0.165, 0.84, 0.44, 1), 
+                  transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
+      transition-delay: var(--reveal-delay, 0s);
+      will-change: opacity, transform;
+    }
+    .reveal-scale {
+      opacity: 0;
+      transform: scale(0.95);
+      transition: opacity 1.2s ease-out, transform 1.2s ease-out;
+      will-change: opacity, transform;
+    }
+    .is-revealed {
+      opacity: 1 !important;
+      transform: translateY(0) scale(1) !important;
+    }
+    /* Fallback for disabled JS or fast scrolling */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-up, .reveal-scale {
+        opacity: 1;
+        transform: none;
+        transition: none;
       }
+    }
   `;
-  document.head.appendChild(style);
-  observeElements();
+  document.head.appendChild(styles);
+
+  setTimeout(initScrollReveal, 100);
 
   /* =====================
      NUMBER COUNTER ANIMATION
@@ -240,7 +299,52 @@ async function initApp(basePath = '.') {
 
   const showNotification = window.showNotification;
 
-  async function handleFormSubmit(container, nameInput, phoneCode, phoneInput, submitBtn) {
+  window.showLoadingOverlay = function() {
+    const overlay = document.createElement('div');
+    overlay.id = 'form-loading-overlay';
+    overlay.style.cssText = `
+      position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+      background-color: rgba(255, 255, 255, 0.95);
+      z-index: 99999; display: flex; flex-direction: column;
+      justify-content: center; align-items: center;
+      transition: opacity 0.3s ease;
+    `;
+    
+    const spinner = document.createElement('div');
+    spinner.style.cssText = `
+      width: 70px; height: 70px;
+      border: 5px solid rgba(166, 53, 69, 0.1);
+      border-top: 5px solid var(--primary-accent, #a63545);
+      border-radius: 50%;
+      animation: form-spin 1s linear infinite;
+    `;
+    
+    const text = document.createElement('p');
+    text.textContent = 'جاري إرسال طلبك...';
+    text.style.cssText = `
+      margin-top: 24px; font-family: "Cairo", sans-serif;
+      font-size: 20px; color: var(--primary-dark, #0d213b);
+      font-weight: 700;
+    `;
+    
+    if (!document.getElementById('form-spinner-keyframes')) {
+      const style = document.createElement('style');
+      style.id = 'form-spinner-keyframes';
+      style.textContent = '@keyframes form-spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }';
+      document.head.appendChild(style);
+    }
+    
+    overlay.appendChild(spinner);
+    overlay.appendChild(text);
+    document.body.appendChild(overlay);
+  };
+
+  window.hideLoadingOverlay = function() {
+    const overlay = document.getElementById('form-loading-overlay');
+    if (overlay) overlay.remove();
+  };
+
+  async function handleFormSubmit(container, nameInput, phoneCode, phoneInput, submitBtn, selectedBudget, selectedUnitType) {
     const name = nameInput.value.trim();
     const code = phoneCode.value;
     const phone = phoneInput.value.trim();
@@ -255,35 +359,62 @@ async function initApp(basePath = '.') {
       return;
     }
 
-    const fullPhone = `${code}${phone}`;
-    const provider = "madinetmasr"; // Hardcoded provider for this website
+    // Preprocess the phone number: remove non-digits and leading zero
+    let cleanPhone = phone.replace(/[^0-9]/g, '');
+    if (cleanPhone.startsWith('0')) {
+      cleanPhone = cleanPhone.substring(1);
+    }
+    let cleanCode = code.replace(/[^0-9]/g, '');
+    const fullPhone = `+${cleanCode}${cleanPhone}`;
+    const provider = selectedBudget ? `madinetmasr (Budget: ${selectedBudget})` : "madinetmasr"; // Appended budget for tracking
 
     const originalBtnText = submitBtn.textContent;
     submitBtn.disabled = true;
     submitBtn.textContent = "جاري الإرسال...";
+    
+    window.showLoadingOverlay();
 
     try {
+      const payload = { name, phone: fullPhone, provider };
+      if (selectedUnitType) {
+        payload.unitType = selectedUnitType;
+      }
+
       const response = await fetch("https://seashell-koala-848874.hostingersite.com/api/v1/forms", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ name, phone: fullPhone, provider }),
+        body: JSON.stringify(payload),
       });
 
       const data = await response.json();
 
       if (response.ok) {
-        showNotification("بمجرد رؤية طلبك سيتم التواصل معك قريبا", "success");
-        nameInput.value = "";
-        phoneInput.value = "";
+        // Google Ads Conversion tracking
+        if (typeof gtag !== 'undefined') {
+          gtag('event', 'conversion', {
+            'send_to': 'AW-17971576405/ln3fCOuj8f4bENX8wflC',
+            'transaction_id': ''
+          });
+        }
+
+        // Redirect to confirmation page
+        setTimeout(() => {
+          const isPagesDir = window.location.pathname.includes('/pages/');
+          const basePath = isPagesDir ? '../' : './';
+          window.location.href = basePath + 'confirmation.html';
+        }, 500); // 500ms delay to smoothly show the loading screen
       } else {
+        window.hideLoadingOverlay();
         showNotification(data.message || "حدث خطأ أثناء إرسال النموذج.", "error");
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalBtnText;
       }
     } catch (error) {
       console.error("Error submitting form:", error);
+      window.hideLoadingOverlay();
       showNotification("تعذر الاتصال بالخادم. حاول مرة أخرى لاحقاً.", "error");
-    } finally {
       submitBtn.disabled = false;
       submitBtn.textContent = originalBtnText;
     }
@@ -310,7 +441,7 @@ async function initApp(basePath = '.') {
       ? formContainer.querySelector('button[type="submit"]')
       : formContainer.querySelector(".btn-submit");
 
-    if (phoneCode) {
+    if (phoneCode && countryOptionsHTML) {
       phoneCode.innerHTML = countryOptionsHTML;
     }
 
@@ -321,9 +452,80 @@ async function initApp(basePath = '.') {
 
       eventTarget.addEventListener(triggerEvent, (e) => {
         e.preventDefault();
-        handleFormSubmit(formContainer, nameInput, phoneCode, phoneInput, submitBtn);
+        
+        let selectedUnitType = null;
+        let selectedBudget = null;
+
+        const unitInput = formContainer.querySelector('.unit-input');
+        const unitSection = formContainer.querySelector('.unit-type-section');
+        const budgetInput = formContainer.querySelector('.budget-input');
+        const budgetSection = formContainer.querySelector('.budget-section');
+        
+        if (unitInput) {
+          selectedUnitType = unitInput.value;
+          if (!selectedUnitType) {
+            if (unitSection) unitSection.classList.add('invalid');
+            showNotification("الرجاء تحديد نوع الوحدة المطلوية", "error");
+            return;
+          }
+        }
+
+        if (budgetInput) {
+          selectedBudget = budgetInput.value;
+          if (!selectedBudget) {
+            if (budgetSection) budgetSection.classList.add('invalid');
+            showNotification("الرجاء تحديد الميزانية المناسبة", "error");
+            return;
+          }
+        }
+        
+        handleFormSubmit(formContainer, nameInput, phoneCode, phoneInput, submitBtn, selectedBudget, selectedUnitType);
       });
     }
+  });
+
+  // Initialize Custom Dropdowns
+  const customDropdowns = document.querySelectorAll('.custom-dropdown-container');
+  customDropdowns.forEach(dropdown => {
+    const selected = dropdown.querySelector('.custom-dropdown-selected');
+    const optionsContainer = dropdown.querySelector('.custom-dropdown-options');
+    const options = dropdown.querySelectorAll('.custom-dropdown-option');
+    const hiddenInput = dropdown.querySelector('input[type="hidden"]');
+    const selectedText = selected.querySelector('.selected-text');
+    const mainIcon = selected.querySelector('.main-icon');
+    const sectionParent = dropdown.closest('div[class*="-section"]');
+
+    selected.addEventListener('click', (e) => {
+      e.stopPropagation();
+      document.querySelectorAll('.custom-dropdown-options').forEach(opt => {
+        if (opt !== optionsContainer) opt.classList.remove('active');
+      });
+      document.querySelectorAll('.custom-dropdown-selected').forEach(sel => {
+        if (sel !== selected) sel.classList.remove('active');
+      });
+      optionsContainer.classList.toggle('active');
+      selected.classList.toggle('active');
+    });
+
+    options.forEach(option => {
+      option.addEventListener('click', () => {
+        selectedText.textContent = option.textContent.trim();
+        hiddenInput.value = option.dataset.value;
+        const iconClass = option.querySelector('i').className;
+        mainIcon.className = iconClass + ' main-icon';
+        
+        optionsContainer.classList.remove('active');
+        selected.classList.remove('active');
+        selected.classList.add('has-value');
+        if (sectionParent) sectionParent.classList.remove('invalid');
+      });
+    });
+  });
+
+  // Close dropdown when clicking outside
+  document.addEventListener('click', () => {
+    document.querySelectorAll('.custom-dropdown-options').forEach(opt => opt.classList.remove('active'));
+    document.querySelectorAll('.custom-dropdown-selected').forEach(sel => sel.classList.remove('active'));
   });
 
   /* =====================

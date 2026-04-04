@@ -5,6 +5,9 @@ const { globalError, handleNotFound } = require('./middlewares/globalErrorHandle
 const authRouter = require('./routes/auth.route');
 const formRouter = require('./routes/form.route');
 
+// Initialize Listeners
+require('./listeners/notification.listener');
+
 const app = express();
 
 // Middlewares

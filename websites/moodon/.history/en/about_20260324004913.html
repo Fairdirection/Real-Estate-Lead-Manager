@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Ras El Hekma</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0B1B3D',
+                            darker: '#060F25',
+                            gold: '#C5A365',
+                            turquoise: '#2BAEBC',
+                            sky: '#E0F2FE',
+                            sand: '#E8DCC2',
+                            muted: '#A3B8CC'
+                        }
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/custom.css">
+</head>
+<body class="bg-brand-dark text-white font-sans antialiased overflow-x-hidden pt-24">
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 py-6 bg-brand-darker/90 backdrop-blur-md border-b border-white/5 transition-all">
+        <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <svg class="w-6 h-6 text-brand-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="square" stroke-width="1.5" d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h3m10-11v10a1 1 0 01-1 1h-3m-6 0V11a1 1 0 011-1h2a1 1 0 011 1v9"/></svg>
+                <span class="font-serif font-bold text-xl tracking-wide text-white">RAS EL HEKMA</span>
+            </a>
+            <div class="hidden md:flex gap-8">
+                <a href="properties/index.html" class="text-sm tracking-widest text-white/80 hover:text-brand-gold transition-colors uppercase">Properties</a>
+                <a href="developers.html" class="text-sm tracking-widest text-white/80 hover:text-brand-gold transition-colors uppercase">Developers</a>
+                <a href="about.html" class="text-sm tracking-widest text-brand-gold transition-colors uppercase">About</a>
+                <a href="contact.html" class="text-sm tracking-widest text-white/80 hover:text-brand-gold transition-colors uppercase">Contact</a>
+            </div>
+            <a href="../ar/about.html" class="text-xs font-serif italic text-brand-gold border border-brand-gold/30 px-3 py-1 hover:bg-brand-gold/10">AR</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="py-24 relative overflow-hidden">
+            <div class="max-w-screen-xl mx-auto px-4 relative z-10 text-center reveal">
+                <span class="text-brand-gold text-xs font-bold tracking-[0.3em] uppercase mb-4 block">Our Vision</span>
+                <h1 class="text-5xl md:text-7xl font-serif mb-8 text-white">Curators of <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-sand to-brand-gold">Coastal Luxury.</span></h1>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="py-16 max-w-screen-xl mx-auto px-4 flex flex-col md:flex-row gap-16 items-center">
+            <div class="md:w-1/2 reveal">
+                <img src="https://images.unsplash.com/photo-1542314831-c6a4d14b8ba2?q=80&w=2000&auto=format&fit=crop" class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-1000 border border-white/10 p-2" alt="Office">
+            </div>
+            <div class="md:w-1/2 reveal" style="transition-delay: 200ms;">
+                <h2 class="text-3xl font-serif mb-6">Elevating the Egyptian Riviera</h2>
+                <div class="w-16 h-1 bg-brand-gold mb-6"></div>
+                <p class="text-brand-sky/70 font-light leading-relaxed mb-6">We are the premier real estate advisory firm dedicated exclusively to the Ras El Hekma destination. As the Northern Coast transforms into a global hotspot, our mission is to guide elite investors and homebuyers precisely to the properties that match their legacy.</p>
+                <p class="text-brand-sky/70 font-light leading-relaxed mb-8">Partnering with master developers like Emaar, Sodic, and Ora, we provide off-market access, discreet advisory, and end-to-end purchasing support.</p>
+                <a href="contact.html" class="inline-block border-b border-brand-gold text-brand-gold pb-1 hover:text-white transition-colors tracking-widest uppercase text-sm">Meet Our Advisors</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brand-darker py-12 mt-24 border-t border-white/5 text-center">
+        <p class="text-xs text-brand-muted tracking-widest uppercase">© 2024 Ras El Hekma Portfolio. All rights reserved.</p>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

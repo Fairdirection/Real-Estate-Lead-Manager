@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties Portfolio | Ras El Hekma</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0B1B3D',
+                            darker: '#060F25',
+                            gold: '#C5A365',
+                            turquoise: '#2BAEBC',
+                            sky: '#E0F2FE',
+                            sand: '#E8DCC2',
+                            muted: '#A3B8CC'
+                        }
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../../assets/css/custom.css">
+</head>
+<body class="bg-brand-dark text-white font-sans antialiased overflow-x-hidden pt-24 min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 py-6 bg-brand-darker/95 backdrop-blur-md border-b border-white/5 transition-all">
+        <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <a href="../index.html" class="flex items-center gap-3">
+                <svg class="w-6 h-6 text-brand-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="square" stroke-width="1.5" d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h3m10-11v10a1 1 0 01-1 1h-3m-6 0V11a1 1 0 011-1h2a1 1 0 011 1v9"/></svg>
+                <span class="font-serif font-bold text-xl tracking-wide text-white">RAS EL HEKMA</span>
+            </a>
+            <div class="hidden md:flex gap-8">
+                <a href="./index.html" class="text-sm tracking-widest text-brand-gold transition-colors uppercase">Properties</a>
+                <a href="../developers.html" class="text-sm tracking-widest text-white/80 hover:text-brand-gold transition-colors uppercase">Developers</a>
+                <a href="../contact.html" class="text-sm tracking-widest text-white/80 hover:text-brand-gold transition-colors uppercase">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Hero -->
+        <section class="py-16 text-center border-b border-white/5 reveal">
+            <h1 class="text-4xl md:text-6xl font-serif mb-4 text-white">Exclusive Portfolio</h1>
+            <p class="text-brand-sky/70 font-light max-w-2xl mx-auto">Discover chalets, twin houses, and standalone villas across the most sought-after compounds.</p>
+        </section>
+
+        <!-- Filters -->
+        <section class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-8 border-b border-white/5 reveal">
+            <div class="flex flex-wrap gap-4 items-center justify-center text-sm">
+                <select class="bg-transparent border border-white/20 text-white px-4 py-3 focus:border-brand-gold outline-none w-48 appearance-none">
+                    <option class="bg-brand-darker">All Developers</option>
+                    <option class="bg-brand-darker">Emaar</option>
+                    <option class="bg-brand-darker">Sodic</option>
+                    <option class="bg-brand-darker">Ora</option>
+                </select>
+                <select class="bg-transparent border border-white/20 text-white px-4 py-3 focus:border-brand-gold outline-none w-48 appearance-none">
+                    <option class="bg-brand-darker">Property Type</option>
+                    <option class="bg-brand-darker">Standalone Villa</option>
+                    <option class="bg-brand-darker">Twin House</option>
+                    <option class="bg-brand-darker">Chalet</option>
+                </select>
+                <button class="bg-brand-gold text-brand-dark font-bold tracking-widest uppercase px-8 py-3 hover:bg-white transition-colors duration-300">Filter</button>
+            </div>
+        </section>
+
+        <!-- Grid -->
+        <section class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <a href="property-template.html" class="block group bg-brand-darker border border-white/5 overflow-hidden reveal">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Villa">
+                        <div class="absolute top-4 left-4 bg-brand-darker text-brand-gold text-xs px-3 py-1 font-bold tracking-widest uppercase">Emaar</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-serif text-white mb-2">Signature Villa - Soul</h3>
+                        <p class="text-sm text-brand-sky/70 mb-4 border-b border-white/10 pb-4">5 Beds • 6 Baths • 450 sqm</p>
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="text-brand-gold font-serif text-lg">25,000,000 EGP</span>
+                            <span class="text-brand-muted uppercase tracking-widest text-[0.65rem]">View Details &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Card 2 -->
+                <a href="property-template.html" class="block group bg-brand-darker border border-white/5 overflow-hidden reveal" style="transition-delay: 100ms;">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1613490908592-ca4b961c0287?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Chalet">
+                        <div class="absolute top-4 left-4 bg-brand-darker text-brand-gold text-xs px-3 py-1 font-bold tracking-widest uppercase">Sodic</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-serif text-white mb-2">Luxury Chalet</h3>
+                        <p class="text-sm text-brand-sky/70 mb-4 border-b border-white/10 pb-4">3 Beds • 2 Baths • 140 sqm</p>
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="text-brand-gold font-serif text-lg">12,500,000 EGP</span>
+                            <span class="text-brand-muted uppercase tracking-widest text-[0.65rem]">View Details &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 3 -->
+                <a href="property-template.html" class="block group bg-brand-darker border border-white/5 overflow-hidden reveal" style="transition-delay: 200ms;">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Twin House">
+                        <div class="absolute top-4 left-4 bg-brand-darker text-brand-gold text-xs px-3 py-1 font-bold tracking-widest uppercase">Ora</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-serif text-white mb-2">Silversands Twin House</h3>
+                        <p class="text-sm text-brand-sky/70 mb-4 border-b border-white/10 pb-4">4 Beds • 4 Baths • 280 sqm</p>
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="text-brand-gold font-serif text-lg">18,000,000 EGP</span>
+                            <span class="text-brand-muted uppercase tracking-widest text-[0.65rem]">View Details &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <button class="border border-brand-gold text-brand-gold px-8 py-3 text-sm tracking-widest uppercase hover:bg-brand-gold hover:text-brand-dark transition-colors">Load More</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="../../assets/js/main.js"></script>
+</body>
+</html>

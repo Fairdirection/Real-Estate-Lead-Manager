@@ -24,11 +24,11 @@ document.addEventListener("DOMContentLoaded", async function () {
                     <div class="project-info">
                         <div class="project-category">${project.category === 'residential' ? 'سكني' : 'تجاري'}</div>
                         <h3>${project.name}</h3>
-                        <p class="location"><i class="fas fa-map-marker-alt"></i> ${project.location}</p>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> ${project.location}</p>
                         <p class="description">${project.description}</p>
                         <div class="project-footer">
                             <p class="price">${project.price}</p>
-                            <a href="${projectDetailsPathPrefix}project-details.html?id=${project.id}" class="project-details-btn">عرض التفاصيل</a>
+                            <a href="/${project.id}" class="project-details-btn">عرض التفاصيل</a>
                         </div>
                     </div>
                 </div>

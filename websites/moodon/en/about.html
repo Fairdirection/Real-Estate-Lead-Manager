@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Wadi Yemm by Modon - Ras El Hekma Luxury</title>
+    <meta name="description" content="Discover the legacy of Wadi Yemm by Modon in Ras El Hekma. A visionary coastal development offering world-class mediterranean living, championship golf, and elite residential units.">
+    <meta name="keywords" content="Wadi Yemm, Modon Holding, Ras El Hekma Vision, North Coast Development, Mediterranean Lifestyle Egypt">
+    <link rel="canonical" href="https://raselhekma.info/en/about.html" />
+    <link rel="alternate" hreflang="ar" href="https://raselhekma.info/ar/about.html" />
+    <link rel="alternate" hreflang="en" href="https://raselhekma.info/en/about.html" />
+    <link rel="alternate" hreflang="x-default" href="https://raselhekma.info/en/about.html" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://raselhekma.info/en/about.html">
+    <meta property="og:title" content="Crafting the Future | Wadi Yemm by Modon">
+    <meta property="og:description" content="Explore the visionaries behind Ras El Hekma's most exclusive residential precinct.">
+    <meta property="og:image" content="https://raselhekma.info/assets/about1.webp">
+
+    <link rel="icon" type="image/svg+xml" href="../assets/modon-logo.svg">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: {
+                            gold: '#C5A365',
+                            navy: '#0B1B3D',
+                            deep: '#060F25',
+                            slate: '#718096'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .text-gold-gradient {
+            background: linear-gradient(to right, #C5A365, #E8DCC2, #C5A365);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Reveal Animation */
+        [data-reveal] {
+            opacity: 1;
+            transform: translateY(0);
+            transition: all 1s ease-out;
+        }
+
+        .js-animate [data-reveal]:not(.revealed) {
+            opacity: 0 !important;
+            transform: translateY(30px) !important;
+        }
+
+        @keyframes pulse-slow {
+            0%, 100% { transform: scale(1.05); opacity: 0.3; }
+            50% { transform: scale(1.1); opacity: 0.4; }
+        }
+        .animate-pulse-slow {
+            animation: pulse-slow 20s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-luxury-deep text-white antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-700 h-24 flex items-center" id="navbar">
+        <div class="max-w-[1800px] mx-auto w-full px-6 md:px-12 flex justify-between items-center">
+            <!-- Brand -->
+            <a href="index.html" class="flex items-center gap-4 group">
+                <img src="../assets/modon-logo.svg" alt="Modon Logo" class="w-32 h-auto brightness-0 invert opacity-90 hover:opacity-100 transition-opacity">
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center gap-12">
+                <a href="index.html" class="text-[0.65rem] uppercase tracking-[0.3em] font-bold hover:text-luxury-gold transition-colors">Home</a>
+                <a href="about.html" class="text-[0.65rem] uppercase tracking-[0.3em] font-bold text-luxury-gold transition-colors">About</a>
+                <a href="contact.html" class="text-[0.65rem] uppercase tracking-[0.3em] font-bold hover:text-luxury-gold transition-colors">Contact</a>
+            </div>
+
+            <!-- Language & CTA -->
+            <div class="flex items-center gap-8">
+                <a href="../ar/about.html" class="text-xs font-bold text-white/50 hover:text-luxury-gold transition-colors tracking-widest uppercase">AR</a>
+                <a href="contact.html" class="hidden md:block px-8 py-3 bg-luxury-gold text-luxury-navy text-[0.65rem] font-bold tracking-[0.2em] hover:bg-white transition-all shadow-xl">Contact Now</a>
+                <button class="lg:hidden text-white" id="mobile-toggle">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-width="1.5" d="M4 8h16M4 16h16"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div id="mobile-nav" class="fixed inset-0 bg-luxury-deep z-[60] flex flex-col items-center justify-center gap-8 translate-y-full transition-transform duration-700 ease-in-out">
+        <button class="absolute top-8 right-8 text-luxury-gold" id="mobile-close">
+            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <a href="index.html" class="text-3xl font-serif text-white hover:text-luxury-gold nav-link">Home</a>
+        <a href="about.html" class="text-3xl font-serif text-white hover:text-luxury-gold nav-link">About</a>
+        <a href="contact.html" class="text-3xl font-serif text-luxury-gold nav-link">Contact</a>
+        <a href="../ar/about.html" class="text-xl text-white/40 font-bold tracking-widest mt-12 uppercase">ARABIC</a>
+    </div>
+
+    <main class="relative z-10">
+        
+        <!-- Premium Cinematic Hero -->
+        <section class="min-h-screen flex items-center justify-center relative px-6 md:px-12 py-32">
+            <div class="absolute inset-0 z-0 overflow-hidden">
+                <!-- Using User Image about3.webp (Masterplan) -->
+                <img src="../assets/about3.webp" class="w-full h-full object-cover opacity-30 scale-105 animate-pulse-slow" alt="Wadi Yemm Masterplan Masterpiece - Ras El Hekma Vision">
+                <div class="absolute inset-0 bg-gradient-to-b from-luxury-deep via-transparent to-luxury-deep"></div>
+            </div>
+
+            <div class="relative z-10 text-center max-w-5xl" data-reveal>
+                <div class="inline-flex items-center gap-4 mb-8">
+                    <span class="w-12 h-[1px] bg-luxury-gold"></span>
+                    <span class="text-luxury-gold font-bold tracking-[0.4em] text-[0.65rem] uppercase">Legacy & Real Estate Excellence</span>
+                    <span class="w-12 h-[1px] bg-luxury-gold"></span>
+                </div>
+                <h1 class="text-6xl md:text-[8rem] font-serif font-black leading-none mb-10 tracking-tighter">
+                    Crafting <br/>
+                    <span class="text-gold-gradient italic">Your Future.</span>
+                </h1>
+                <p class="text-luxury-slate font-light text-xl md:text-2xl max-w-3xl mx-auto leading-relaxed mb-12 opacity-80">
+                    Your exclusive gateway to the rarest investment opportunities in the heart of the North Coast, where real estate brilliance meets global vision.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+                    <a href="contact.html" class="px-16 py-5 bg-luxury-gold text-luxury-navy font-black tracking-[0.4em] text-[0.7rem] hover:bg-white transition-all shadow-2xl block w-full sm:w-auto uppercase">Consult an Advisor</a>
+                </div>
+            </div>
+            
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-40">
+                <i class="fa-solid fa-chevron-down text-luxury-gold text-2xl"></i>
+            </div>
+        </section>
+
+        <!-- The Vision Pillars -->
+        <section class="max-w-[1800px] mx-auto px-8 py-32" data-reveal>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="glass p-12 group hover:border-luxury-gold/50 transition-all duration-700 relative overflow-hidden">
+                    <div class="w-16 h-16 bg-luxury-gold/10 flex items-center justify-center mb-10 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-chess-king text-luxury-gold text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-white mb-6">Strategic Strategy</h3>
+                    <p class="text-luxury-slate font-light leading-relaxed">We develop long-term investment portfolios in the Middle East's most economically promising regional hubs.</p>
+                </div>
+                <div class="glass p-12 group hover:border-luxury-gold/50 transition-all duration-700 relative overflow-hidden">
+                    <div class="w-16 h-16 bg-luxury-gold/10 flex items-center justify-center mb-10 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-handshake-simple text-luxury-gold text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-white mb-6">Elite Alliances</h3>
+                    <p class="text-luxury-slate font-light leading-relaxed">Our close partnership with Modon Holding grants our clients priority access to the most exclusive units.</p>
+                </div>
+                <div class="glass p-12 group hover:border-luxury-gold/50 transition-all duration-700 relative overflow-hidden">
+                    <div class="w-16 h-16 bg-luxury-gold/10 flex items-center justify-center mb-10 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-shield-halved text-luxury-gold text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-white mb-6">Absolute Trust</h3>
+                    <p class="text-luxury-slate font-light leading-relaxed">Complete confidentiality and absolute credibility are the pillars of our relationship with global investors.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Story Section with about1.webp -->
+        <section class="max-w-[1800px] mx-auto px-8 py-40 border-t border-white/5 bg-white/[0.01]" data-reveal>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-32 items-center">
+                <div class="relative">
+                    <div class="aspect-square overflow-hidden border border-luxury-gold/20 p-4 relative z-10">
+                        <!-- Using User Image about1.webp -->
+                        <img src="../assets/about1.webp" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-1000" alt="Wadi Yemm Urban Excellence and High-End Consulting">
+                    </div>
+                    <div class="absolute -bottom-10 -right-4 glass p-10 z-20 hidden md:block">
+                        <span class="text-5xl font-serif font-bold text-luxury-gold block mb-2">+10</span>
+                        <span class="text-[0.6rem] uppercase tracking-widest text-luxury-slate font-black">Years of Consulting Mastery</span>
+                    </div>
+                </div>
+                <div class="space-y-12">
+                    <div class="space-y-6">
+                        <span class="text-luxury-gold uppercase tracking-[0.4em] text-[0.6rem] font-black block">Our Global Vision</span>
+                        <h2 class="text-5xl md:text-7xl font-serif text-white leading-tight">Redefining <br/><span class="italic text-gold-gradient">Property Standards.</span></h2>
+                    </div>
+                    <p class="text-luxury-slate text-xl font-light leading-relaxed">As an authorized strategic partner, we guide elite investments in the most significant coastal areas of Ras El Hekma. We believe property is a space for legacy preservation.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                        <div class="flex items-start gap-4">
+                            <i class="fa-solid fa-gem text-luxury-gold mt-1"></i>
+                            <div>
+                                <h4 class="text-white font-bold mb-2">Priority Access</h4>
+                                <p class="text-sm text-luxury-slate">Secure rare opportunities before they reach the open market at the best entry prices.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i class="fa-solid fa-gem text-luxury-gold mt-1"></i>
+                            <div>
+                                <h4 class="text-white font-bold mb-2">Elite Advisory</h4>
+                                <p class="text-sm text-luxury-slate">A team of senior experts to help you make the most informed investment decisions.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Masterplan Highlights -->
+        <section class="max-w-[1800px] mx-auto px-8 py-40 border-t border-white/5" data-reveal>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-serif text-white italic text-gold-gradient">The Boulevard</h3>
+                    <p class="text-luxury-slate font-light text-sm leading-loose">A vibrant, mixed-use urban avenue filled with premium boutiques, cafés, restaurants, and cultural experiences. The heartbeat of the community.</p>
+                </div>
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-serif text-white italic text-gold-gradient">The Promenade</h3>
+                    <p class="text-luxury-slate font-light text-sm leading-loose">A scenic waterfront pathway ideal for walking, cycling, and dining with panoramic sea views across the Mediterranean.</p>
+                </div>
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-serif text-white italic text-gold-gradient">Beach & Theatre</h3>
+                    <p class="text-luxury-slate font-light text-sm leading-loose">An integrated beachfront amphitheatre with 10,000+ seats, dedicated for live entertainment, world-class events, and sunset gatherings.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Connectivity & Stats -->
+        <section class="max-w-[1800px] mx-auto px-8 py-40 bg-white/[0.01]" data-reveal>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-center">
+                <div class="space-y-4">
+                    <span class="text-5xl font-serif font-black text-white">22%</span>
+                    <span class="text-[0.6rem] uppercase tracking-widest text-luxury-gold block">Green Parks & Nature</span>
+                </div>
+                <div class="space-y-4">
+                    <span class="text-5xl font-serif font-black text-white">4</span>
+                    <span class="text-[0.6rem] uppercase tracking-widest text-luxury-gold block">International Marinas</span>
+                </div>
+                <div class="space-y-4">
+                    <span class="text-5xl font-serif font-black text-white">2</span>
+                    <span class="text-[0.6rem] uppercase tracking-widest text-luxury-gold block">Championship Golf Courses</span>
+                </div>
+                <div class="space-y-4">
+                    <span class="text-5xl font-serif font-black text-white">1</span>
+                    <span class="text-[0.6rem] uppercase tracking-widest text-luxury-gold block">International Cruise Terminal</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Spotlight with about2.webp -->
+        <section class="max-w-[1800px] mx-auto px-8 py-32" data-reveal>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-20 items-center">
+                <div class="lg:col-span-4 space-y-8">
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-white">Luxury <br/><span class="text-gold-gradient italic">Unit Collection.</span></h2>
+                    <p class="text-luxury-slate font-light text-lg">We offer a curated selection of beachfront villas and mansions that embody the concept of absolute luxury in Wadi Yemm and Ras El Hekma.</p>
+                    <a href="contact.html" class="inline-block border-b-2 border-luxury-gold text-luxury-gold pb-2 text-sm uppercase tracking-widest font-bold hover:text-white hover:border-white transition-all">Request Details</a>
+                </div>
+                <div class="lg:col-span-8">
+                    <div class="relative group">
+                        <!-- Using User Image about2.webp (Villa) -->
+                        <img src="../assets/about2.webp" class="w-full h-auto object-cover border border-white/5" alt="Ultra-Luxury Villa at Wadi Yemm North Coast Egypt">
+                        <div class="absolute inset-0 bg-luxury-navy/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center px-4">
+                            <span class="text-white font-serif italic text-2xl tracking-[0.3em] text-center">WADI YEMM ULTRA-VILLAS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-[1500px] mx-auto px-8 py-40 text-center" data-reveal>
+            <div class="glass p-20 md:p-32 relative overflow-hidden group">
+                <div class="absolute inset-0 bg-luxury-gold opacity-0 group-hover:opacity-5 transition-opacity duration-1000"></div>
+                <h2 class="text-5xl md:text-8xl font-serif font-bold text-white mb-10 leading-tight">Ready to be <br/><span class="italic text-gold-gradient">Part of the Legacy?</span></h2>
+                <p class="text-luxury-slate font-light text-xl md:text-2xl max-w-3xl mx-auto mb-20 opacity-80">
+                    Rare opportunities wait for no one. Connect with our private advisor now to discuss your investment objectives in Ras El Hekma.
+                </p>
+                <a href="contact.html" class="px-20 py-7 bg-luxury-gold text-luxury-navy font-black tracking-[0.5em] text-[0.8rem] hover:bg-white transition-all shadow-[0_20px_80px_rgba(197,163,101,0.4)] uppercase">Register Your Interest</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-luxury-deep py-16 border-t border-white/5 relative z-10">
+        <div class="max-w-[1800px] mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-10">
+            <img src="../assets/modon-logo.svg" alt="Modon Logo" class="w-32 brightness-0 invert">
+            <div class="flex gap-8 text-[0.65rem] uppercase tracking-widest font-bold text-luxury-slate">
+                <a href="index.html" class="hover:text-luxury-gold">Home</a>
+                <a href="contact.html" class="hover:text-luxury-gold">Contact</a>
+                <span>&copy; 2026 Elite Portfolio</span>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/201036802656" target="_blank"
+        class="fixed bottom-8 right-8 z-[100] group">
+        <span class="absolute h-full w-full rounded-full bg-[#25D366] opacity-30 animate-pulse"></span>
+        <div class="relative bg-[#25D366] p-4 rounded-full shadow-2xl">
+            <i class="fa-brands fa-whatsapp text-white text-3xl"></i>
+        </div>
+    </a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('js-animate');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add('revealed');
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('[data-reveal]').forEach(el => revealObserver.observe(el));
+        });
+
+        window.addEventListener('scroll', () => {
+            const n = document.getElementById('navbar');
+            if (window.scrollY > 100) n.classList.add('bg-luxury-deep/90', 'backdrop-blur-xl', 'h-20');
+            else n.classList.remove('bg-luxury-deep/90', 'backdrop-blur-xl', 'h-20');
+        });
+
+        const toggle = document.getElementById('mobile-toggle');
+        const menu = document.getElementById('mobile-nav');
+        if(toggle) {
+            toggle.onclick = () => menu.classList.remove('translate-y-full');
+            document.getElementById('mobile-close').onclick = () => menu.classList.add('translate-y-full');
+            document.querySelectorAll('.nav-link').forEach(l => l.onclick = () => menu.classList.add('translate-y-full'));
+        }
+    </script>
+</body>
+</html>

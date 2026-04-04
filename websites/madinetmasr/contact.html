@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تواصل معنا - مدينة مصر للإسكان والتعمير</title>
+  <meta name="description"
+    content="تواصل مع مبيعات شركة مدينة مصر للإسكان والتعمير (MNHD). احجز وحدتك العقارية الآن في أحدث مشاريعنا كتاج سيتي وسراي، وتعرف على خطط السداد والعروض المتاحة." />
+  <meta name="keywords"
+    content="تواصل مدينة مصر, مبيعات مدينة مصر للإسكان والتعمير, رقم مبيعات MNHD, عقارات مصر, تاج سيتي, سراي" />
+  <link rel="icon" href="assets/images/logo.png.webp" type="image/x-icon" />
+
+  <!-- Open Graph & Social Meta Tags -->
+  <meta property="og:title" content="تواصل معنا - مدينة مصر للإسكان والتعمير" />
+  <meta property="og:description"
+    content="تواصل مع شركة مدينة مصر للإسكان والتعمير. احجز وحدتك السكنية والتجارية الآن." />
+  <meta property="og:image" content="https://madinetmasr-group.com/assets/images/logo.png.webp" />
+  <meta property="og:url" content="https://madinetmasr-group.com/contact" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="تواصل معنا - مدينة مصر للإسكان والتعمير" />
+  <meta name="twitter:description"
+    content="تواصل مع شركة مدينة مصر للإسكان والتعمير للحصول على أحدث العروض والمشاريع." />
+
+  <!-- Canonical & Language -->
+  <link rel="canonical" href="https://madinetmasr-group.com/contact" />
+  <link rel="alternate" hreflang="ar-eg" href="https://madinetmasr-group.com/contact" />
+
+  <!-- Performance Preloads -->
+  <link rel="preload" href="assets/css/vendor/google-fonts.css" as="style" />
+  <link rel="preload" href="assets/css/style.css" as="style" />
+
+  <!-- Schema.org Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "mainEntity": {
+      "@type": "RealEstateAgent",
+      "name": "شركة مدينة مصر للإسكان والتعمير",
+    "telephone": "+201515124909",
+    "email": "info@fairdirection.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "شارع النيل",
+      "addressLocality": "القاهرة",
+      "addressCountry": "EG"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+201515124909",
+        "contactType": "Sales",
+        "areaServed": "EG",
+        "availableLanguage": ["Arabic", "English"]
+      }
+    }
+  }
+  </script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/vendor/toastify.min.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="assets/css/vendor/google-fonts.min.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print"
+    onload="this.media='all'">
+  <link rel="stylesheet" href="assets/css/style.min.css">
+  <style>
+    /* Custom Dropdown Container */
+    .custom-dropdown-container {
+      position: relative;
+      width: 100%;
+    }
+    .custom-dropdown-selected {
+      display: flex;
+      align-items: center;
+      padding: 14px 18px;
+      background: var(--white);
+      border: 2px solid var(--gray-border, #e5e7eb);
+      border-radius: 8px; /* matching input */
+      cursor: pointer;
+      color: var(--gray-text);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 8px rgba(0, 61, 122, 0.04);
+    }
+    .custom-dropdown-selected i.main-icon {
+      margin-left: 10px; /* For RTL */
+      color: var(--primary-accent);
+      font-size: 1.1rem;
+    }
+    .custom-dropdown-selected .dropdown-arrow {
+      margin-right: auto; /* Push to left in RTL */
+      transition: transform 0.3s ease;
+      font-size: 0.9rem;
+      color: var(--primary-accent);
+    }
+    .custom-dropdown-selected.active {
+      border-color: var(--primary-accent);
+      box-shadow: 0 0 0 3px rgba(166, 53, 69, 0.10);
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+    .custom-dropdown-selected.active .dropdown-arrow {
+      transform: rotate(180deg);
+    }
+    .custom-dropdown-selected.has-value {
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+    .custom-dropdown-options {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--white);
+      border: 2px solid var(--primary-accent);
+      border-top: none;
+      border-bottom-left-radius: 8px;
+      border-bottom-right-radius: 8px;
+      box-shadow: 0 8px 24px rgba(0, 61, 122, 0.15);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-5px);
+      transition: all 0.3s ease;
+      z-index: 100;
+      max-height: 250px;
+      overflow-y: auto;
+    }
+    .custom-dropdown-options.active {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .custom-dropdown-option {
+      display: flex;
+      align-items: center;
+      padding: 12px 18px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--primary-dark);
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+      border-bottom: 1px solid #f9f9f9;
+    }
+    .custom-dropdown-option:last-child {
+      border-bottom: none;
+    }
+    .custom-dropdown-option i {
+      margin-left: 10px;
+      color: var(--gray-text);
+      font-size: 1.1rem;
+      transition: color 0.2s ease;
+      width: 24px;
+      text-align: center;
+    }
+    .custom-dropdown-option:hover {
+      background: rgba(166, 53, 69, 0.05);
+      color: var(--primary-accent);
+    }
+    .custom-dropdown-option:hover i {
+      color: var(--primary-accent);
+    }
+    .budget-section.invalid .custom-dropdown-selected {
+      border-color: #ff5f6d;
+      box-shadow: 0 0 0 3px rgba(255, 95, 109, 0.15);
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17971576405"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'AW-17971576405');
+  </script>
+</head>
+
+<body>
+  <!-- Header Placeholder -->
+  <div id="header-placeholder"></div>
+
+  <main>
+    <!-- Page Title -->
+    <section style="padding: 160px 0 60px; background: var(--light-bg)">
+      <div class="container">
+        <h1 style="color: var(--primary-dark); margin-bottom: 20px">
+          تواصل معنا
+        </h1>
+        <p style="color: var(--gray-text); font-size: 18px">
+          نسعد بسماع آرائك واستفساراتك
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section style="padding: 80px 0; background: var(--white)">
+      <div class="container">
+        <div style="max-width: 800px; margin: 0 auto 60px;">
+          <!-- Contact Form -->
+          <div>
+            <h2 style="
+                color: var(--primary-dark);
+                margin-bottom: 30px;
+                font-size: 2rem;
+                font-weight: 700;
+                letter-spacing: 0.5px;
+                text-align: center;
+              ">
+              تواصل معنا الآن
+            </h2>
+            <form class="contact-page-form" style="
+                background: #fff;
+                border-radius: 18px;
+                box-shadow: 0 4px 24px rgba(0, 61, 122, 0.07);
+                padding: 36px 28px;
+                display: flex;
+                flex-direction: column;
+                gap: 28px;
+              ">
+              <div style="display: flex; flex-direction: column; gap: 8px">
+                <label for="contact_name" style="
+                    color: var(--primary-dark);
+                    font-weight: 700;
+                    font-size: 1.1rem;
+                    margin-bottom: 4px;
+                  ">الاسم</label>
+                <input type="text" id="contact_name" required placeholder="أدخل اسمك" aria-label="أدخل اسمك" style="
+                    padding: 16px 18px;
+                    border: 2px solid var(--gray-border);
+                    border-radius: 12px;
+                    font-family: &quot;Cairo&quot;, sans-serif;
+                    font-size: 15px;
+                    background: var(--white);
+                    color: var(--gray-text);
+                    transition:
+                      border-color 0.3s,
+                      box-shadow 0.3s;
+                    box-shadow: 0 2px 8px rgba(0, 61, 122, 0.04);
+                    outline: none;
+                  " onfocus="
+                    this.style.borderColor = 'var(--primary-accent)';
+                    this.style.boxShadow = '0 0 0 3px rgba(166,53,69,0.10)';
+                  " onblur="
+                    this.style.borderColor = 'var(--gray-border)';
+                    this.style.boxShadow = '0 2px 8px rgba(0,61,122,0.04)';
+                  " />
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 8px">
+                <label for="contact_phone" style="
+                    color: var(--primary-dark);
+                    font-weight: 700;
+                    font-size: 1.1rem;
+                    margin-bottom: 4px;
+                  ">رقم الهاتف</label>
+                <div style="display: flex; gap: 8px">
+                  <select class="phone-code" aria-label="رمز الدولة" id="contact_code" style="
+                      padding: 16px 12px;
+                      border: 2px solid var(--gray-border);
+                      border-radius: 12px;
+                      font-family: &quot;Cairo&quot;, sans-serif;
+                      font-size: 15px;
+                      background: var(--white);
+                      color: var(--gray-text);
+                      transition:
+                        border-color 0.3s,
+                        box-shadow 0.3s;
+                      box-shadow: 0 2px 8px rgba(0, 61, 122, 0.04);
+                      outline: none;
+                      cursor: pointer;
+                      min-width: 110px;
+                    " onfocus="
+                      this.style.borderColor = 'var(--primary-accent)';
+                      this.style.boxShadow = '0 0 0 3px rgba(166,53,69,0.10)';
+                    " onblur="
+                      this.style.borderColor = 'var(--gray-border)';
+                      this.style.boxShadow = '0 2px 8px rgba(0,61,122,0.04)';
+                    ">
+                    <option value="+20" selected>🇪🇬 +20</option>
+                    <option value="+971">🇦🇪 +971</option>
+                    <option value="+966">🇸🇦 +966</option>
+                    <option value="+965">🇰🇼 +965</option>
+                    <option value="+974">🇶🇦 +974</option>
+                    <option value="+968">🇴🇲 +968</option>
+                    <option value="+973">🇧🇭 +973</option>
+                    <option value="+962">🇯🇴 +962</option>
+                    <option value="+961">🇱🇧 +961</option>
+                    <option value="+963">🇸🇾 +963</option>
+                    <option value="+964">🇮🇶 +964</option>
+                    <option value="+967">🇾🇪 +967</option>
+                    <option value="+249">🇸🇩 +249</option>
+                    <option value="+218">🇱🇾 +218</option>
+                    <option value="+216">🇹🇳 +216</option>
+                    <option value="+213">🇩🇿 +213</option>
+                    <option value="+212">🇲🇦 +212</option>
+                    <option value="+1">🇺🇸 +1</option>
+                    <option value="+44">🇬🇧 +44</option>
+                    <option value="+33">🇫🇷 +33</option>
+                    <option value="+49">🇩🇪 +49</option>
+                    <option value="+39">🇮🇹 +39</option>
+                    <option value="+34">🇪🇸 +34</option>
+                  </select>
+                  <input type="tel" id="contact_phone" class="phone-input" required placeholder="أدخل رقم هاتفك"
+                    aria-label="رقم الهاتف" style="
+                      flex: 1;
+                      padding: 16px 18px;
+                      border: 2px solid var(--gray-border);
+                      border-radius: 12px;
+                      font-family: &quot;Cairo&quot;, sans-serif;
+                      font-size: 15px;
+                      background: var(--white);
+                      color: var(--gray-text);
+                      transition:
+                        border-color 0.3s,
+                        box-shadow 0.3s;
+                      box-shadow: 0 2px 8px rgba(0, 61, 122, 0.04);
+                      outline: none;
+                      direction: ltr;
+                      text-align: right;
+                    " onfocus="
+                      this.style.borderColor = 'var(--primary-accent)';
+                      this.style.boxShadow = '0 0 0 3px rgba(166,53,69,0.10)';
+                    " onblur="
+                      this.style.borderColor = 'var(--gray-border)';
+                      this.style.boxShadow = '0 2px 8px rgba(0,61,122,0.04)';
+                    " />
+                </div>
+              </div>
+              
+              <div class="unit-type-section" style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px;">
+                <label for="contact_unit" style="color: var(--primary-dark); font-weight: 700; font-size: 1.1rem; margin-bottom: 2px;">
+                  نوع الوحدة المطلوبة
+                </label>
+                <div class="custom-dropdown-container">
+                  <div class="custom-dropdown-selected">
+                    <i class="fa-solid fa-home main-icon"></i>
+                    <span class="selected-text">اختر نوع الوحدة</span>
+                    <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                  </div>
+                  <div class="custom-dropdown-options">
+                    <div class="custom-dropdown-option" data-value="شقة">
+                      <i class="fa-regular fa-building"></i> شقة سكنية
+                    </div>
+                    <div class="custom-dropdown-option" data-value="فيلا">
+                      <i class="fa-solid fa-house-chimney"></i> فيلا مستقلة
+                    </div>
+                    <div class="custom-dropdown-option" data-value="دوبلكس">
+                      <i class="fa-solid fa-layer-group"></i> دوبلكس
+                    </div>
+                    <div class="custom-dropdown-option" data-value="تاون هاوس">
+                      <i class="fa-solid fa-house-user"></i> تاون هاوس
+                    </div>
+                    <div class="custom-dropdown-option" data-value="تجاري - إداري">
+                      <i class="fa-solid fa-store"></i> تجاري / إداري
+                    </div>
+                  </div>
+                  <input type="hidden" class="unit-input" name="contact_unit" value="" required>
+                </div>
+              </div>
+
+              <div class="budget-section" style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px;">
+                <label for="contact_budget" style="color: var(--primary-dark); font-weight: 700; font-size: 1.1rem; margin-bottom: 2px;">
+                  الميزانية الاستثمارية المتاحة
+                </label>
+                <div class="custom-dropdown-container">
+                  <div class="custom-dropdown-selected">
+                    <i class="fa-solid fa-wallet main-icon"></i>
+                    <span class="selected-text">اختر ميزانيتك بدءاً من 5 مليون</span>
+                    <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                  </div>
+                  <div class="custom-dropdown-options">
+                    <div class="custom-dropdown-option" data-value="5-10">
+                      <i class="fa-solid fa-house"></i> من 5 إلى 10 مليون جنيه
+                    </div>
+                    <div class="custom-dropdown-option" data-value="10-15">
+                      <i class="fa-solid fa-house-chimney-window"></i> من 10 إلى 15 مليون جنيه
+                    </div>
+                    <div class="custom-dropdown-option" data-value="15-20">
+                      <i class="fa-solid fa-building"></i> من 15 إلى 20 مليون جنيه
+                    </div>
+                    <div class="custom-dropdown-option" data-value="20-30">
+                      <i class="fa-solid fa-city"></i> من 20 إلى 30 مليون جنيه
+                    </div>
+                    <div class="custom-dropdown-option" data-value="30+">
+                      <i class="fa-solid fa-crown"></i> أكثر من 30 مليون جنيه
+                    </div>
+                  </div>
+                  <input type="hidden" class="budget-input" name="contact_budget" value="" required>
+                </div>
+              </div>
+
+              <button class="btn-submit contact-btn" type="submit" aria-label="إرسال البيانات" style="
+                  width: 100%;
+                  padding: 18px 0;
+                  background: linear-gradient(135deg, var(--primary-accent) 0%, #8b2a38 100%);
+                  color: var(--white);
+                  border: none;
+                  border-radius: 30px;
+                  font-weight: 700;
+                  font-size: 18px;
+                  cursor: pointer;
+                  font-family: 'Cairo', sans-serif;
+                  box-shadow: 0 8px 24px rgba(166, 53, 69, 0.3);
+                  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 12px;
+                "
+                onmouseover="this.style.transform='translateY(-5px) scale(1.02)'; this.style.boxShadow='0 15px 35px rgba(166, 53, 69, 0.4)';"
+                onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 8px 24px rgba(166, 53, 69, 0.3)';">
+                <span>أرسل رسالتك الآن</span>
+                <i class="fas fa-paper-plane" style="font-size: 1.1em;"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div style="max-width: 1000px; margin: 0 auto;">
+          <h2 style="color: var(--primary-dark); margin-bottom: 30px; text-align: center;">
+            معلومات التواصل
+          </h2>
+
+          <div style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+              gap: 20px;
+            ">
+            <div style="
+                background: var(--light-bg);
+                padding: 20px;
+                border-radius: 10px;
+                border-bottom: 4px solid var(--primary-accent);
+              ">
+              <h3 style="color: var(--primary-dark); margin-bottom: 10px">
+                العنوان
+              </h3>
+              <p style="color: var(--gray-text); font-size: 14px">
+                شارع النيل - القاهرة - مصر
+              </p>
+            </div>
+
+            <div style="
+                background: var(--light-bg);
+                padding: 20px;
+                border-radius: 10px;
+                border-bottom: 4px solid var(--primary-accent);
+              ">
+              <h3 style="color: var(--primary-dark); margin-bottom: 10px">
+                الهاتف
+              </h3>
+              <a href="tel:+201515124909" style="
+                  color: var(--primary-accent); 
+                  font-size: 16px; 
+                  font-weight: 700; 
+                  text-decoration: none; 
+                  display: inline-flex; 
+                  align-items: center; 
+                  gap: 8px; 
+                  transition: all 0.3s ease;
+                " onmouseover="this.style.transform='translateX(-5px)'; this.style.color='var(--primary-dark)';"
+                onmouseout="this.style.transform='translateX(0)'; this.style.color='var(--primary-accent)';">
+                <i class="fas fa-phone-alt"></i> +20 151 512 4909
+              </a>
+            </div>
+
+            <div style="
+                background: var(--light-bg);
+                padding: 20px;
+                border-radius: 10px;
+                border-bottom: 4px solid var(--primary-accent);
+              ">
+              <h3 style="color: var(--primary-dark); margin-bottom: 10px">
+                البريد الإلكتروني
+              </h3>
+              <a href="mailto:info@fairdirection.com" style="
+                  color: var(--primary-accent); 
+                  font-size: 15px; 
+                  font-weight: 600; 
+                  text-decoration: none; 
+                  display: inline-flex; 
+                  align-items: center; 
+                  gap: 8px; 
+                  margin-bottom: 5px;
+                  transition: all 0.3s ease;
+                " onmouseover="this.style.transform='translateX(-5px)'; this.style.color='var(--primary-dark)';"
+                onmouseout="this.style.transform='translateX(0)'; this.style.color='var(--primary-accent)';">
+                <i class="fas fa-envelope"></i> info@fairdirection.com
+              </a><br>
+              <a href="mailto:operation@fairdirection.com" style="
+                  color: var(--primary-accent); 
+                  font-size: 15px; 
+                  font-weight: 600; 
+                  text-decoration: none; 
+                  display: inline-flex; 
+                  align-items: center; 
+                  gap: 8px; 
+                  transition: all 0.3s ease;
+                " onmouseover="this.style.transform='translateX(-5px)'; this.style.color='var(--primary-dark)';"
+                onmouseout="this.style.transform='translateX(0)'; this.style.color='var(--primary-accent)';">
+                <i class="fas fa-headset"></i> operation@fairdirection.com
+              </a>
+            </div>
+
+            <div style="
+                background: var(--light-bg);
+                padding: 20px;
+                border-radius: 10px;
+                border-bottom: 4px solid var(--primary-accent);
+              ">
+              <h3 style="color: var(--primary-dark); margin-bottom: 10px">
+                ساعات العمل
+              </h3>
+              <p style="color: var(--gray-text); font-size: 14px">
+                السبت - الخميس: 9:00 ص - 6:00 م
+              </p>
+              <p style="color: var(--gray-text); font-size: 14px">
+                الجمعة والعطل الرسمية: مغلق
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offices Section -->
+    <section style="padding: 80px 0; background: var(--gray-light)">
+      <div class="container">
+        <h2 style="
+            color: var(--primary-dark);
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 32px;
+          ">
+          فروعنا
+        </h2>
+        <div style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+          ">
+          <div style="
+              background: white;
+              padding: 30px;
+              border-radius: 10px;
+              box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+              text-align: center;
+            ">
+            <h3 style="color: var(--primary-dark); margin-bottom: 15px">
+              القاهرة الجديدة
+            </h3>
+            <p style="
+                color: var(--gray-text);
+                font-size: 14px;
+                margin-bottom: 10px;
+              ">
+              شارع التسعين - القاهرة الجديدة
+            </p>
+            <a href="tel:+201515124909" style="
+                color: var(--white);
+                background: var(--primary-accent);
+                padding: 10px 20px;
+                border-radius: 20px;
+                text-decoration: none;
+                font-weight: 600;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                transition: all 0.3s ease;
+                box-shadow: 0 4px 10px rgba(166,53,69,0.2);
+              "
+              onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 6px 15px rgba(166,53,69,0.3)';"
+              onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 10px rgba(166,53,69,0.2)';">
+              <i class="fas fa-phone-alt"></i> اتصل بالفرع
+            </a>
+          </div>
+
+          <div style="
+              background: white;
+              padding: 30px;
+              border-radius: 10px;
+              box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+              text-align: center;
+            ">
+            <h3 style="color: var(--primary-dark); margin-bottom: 15px">
+              العاصمة الإدارية
+            </h3>
+            <p style="
+                color: var(--gray-text);
+                font-size: 14px;
+                margin-bottom: 10px;
+              ">
+              الحي السكني - العاصمة الإدارية
+            </p>
+            <a href="tel:+201515124909" style="
+                color: var(--white);
+                background: var(--primary-accent);
+                padding: 10px 20px;
+                border-radius: 20px;
+                text-decoration: none;
+                font-weight: 600;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                transition: all 0.3s ease;
+                box-shadow: 0 4px 10px rgba(166,53,69,0.2);
+              "
+              onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 6px 15px rgba(166,53,69,0.3)';"
+              onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 10px rgba(166,53,69,0.2)';">
+              <i class="fas fa-phone-alt"></i> اتصل بالفرع
+            </a>
+          </div>
+
+          <div style="
+              background: white;
+              padding: 30px;
+              border-radius: 10px;
+              box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+              text-align: center;
+            ">
+            <h3 style="color: var(--primary-dark); margin-bottom: 15px">
+              الشيخ زايد
+            </h3>
+            <p style="
+                color: var(--gray-text);
+                font-size: 14px;
+                margin-bottom: 10px;
+              ">
+              منطقة الشيخ زايد - الجيزة
+            </p>
+            <a href="tel:+201515124909" style="
+                color: var(--white);
+                background: var(--primary-accent);
+                padding: 10px 20px;
+                border-radius: 20px;
+                text-decoration: none;
+                font-weight: 600;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                transition: all 0.3s ease;
+                box-shadow: 0 4px 10px rgba(166,53,69,0.2);
+              "
+              onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 6px 15px rgba(166,53,69,0.3)';"
+              onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 10px rgba(166,53,69,0.2)';">
+              <i class="fas fa-phone-alt"></i> اتصل بالفرع
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section style="padding: 80px 0; background: white">
+      <div class="container">
+        <h2 style="
+            color: var(--primary-dark);
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 32px;
+          ">
+          الأسئلة الشائعة
+        </h2>
+        <div style="max-width: 700px; margin: 0 auto">
+          <div class="faq-toggle" style="
+              background: var(--light-bg);
+              padding: 20px;
+              margin-bottom: 15px;
+              border-radius: 10px;
+              cursor: pointer;
+              border-right: 4px solid var(--primary-accent);
+              transition: all 0.3s ease;
+            ">
+            <h4 style="color: var(--primary-dark); margin: 0; user-select: none">
+              ما هي شروط السداد؟
+            </h4>
+            <p style="
+                color: var(--gray-text);
+                margin: 10px 0 0 0;
+                display: none;
+                font-size: 14px;
+              ">
+              نوفر خطط سداد مرنة تبدأ من 10% عند الحجز و60% عند الاستلام.
+            </p>
+          </div>
+
+          <div class="faq-toggle" style="
+              background: var(--light-bg);
+              padding: 20px;
+              margin-bottom: 15px;
+              border-radius: 10px;
+              cursor: pointer;
+              border-right: 4px solid var(--primary-accent);
+              transition: all 0.3s ease;
+            ">
+            <h4 style="color: var(--primary-dark); margin: 0; user-select: none">
+              متى سيتم التسليم؟
+            </h4>
+            <p style="
+                color: var(--gray-text);
+                margin: 10px 0 0 0;
+                display: none;
+                font-size: 14px;
+              ">
+              تختلف فترات التسليم حسب المشروع، لكن عادة ما تكون بين 2-4 سنوات من
+              التوقيع.
+            </p>
+          </div>
+
+          <div class="faq-toggle" style="
+              background: var(--light-bg);
+              padding: 20px;
+              margin-bottom: 15px;
+              border-radius: 10px;
+              cursor: pointer;
+              border-right: 4px solid var(--primary-accent);
+              transition: all 0.3s ease;
+            ">
+            <h4 style="color: var(--primary-dark); margin: 0; user-select: none">
+              هل تقدمون تمويلاً عقارياً؟
+            </h4>
+            <p style="
+                color: var(--gray-text);
+                margin: 10px 0 0 0;
+                display: none;
+                font-size: 14px;
+              ">
+              نعم، نتعاون مع البنوك المصرية الرائدة لتقديم تمويل عقاري بأفضل
+              الشروط.
+            </p>
+          </div>
+
+          <div class="faq-toggle" style="
+              background: var(--light-bg);
+              padding: 20px;
+              margin-bottom: 15px;
+              border-radius: 10px;
+              cursor: pointer;
+              border-right: 4px solid var(--primary-accent);
+              transition: all 0.3s ease;
+            ">
+            <h4 style="color: var(--primary-dark); margin: 0; user-select: none">
+              ما هي الخدمات المتاحة بالمشروع؟
+            </h4>
+            <p style="
+                color: var(--gray-text);
+                margin: 10px 0 0 0;
+                display: none;
+                font-size: 14px;
+              ">
+              توفر مشاريعنا خدمات متكاملة تشمل أمن 24/7، صيانة دورية، ملاعب
+              رياضية، حمامات سباحة، وأندية اجتماعية.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section">
+      <div class="container">
+        <h2>الأسئلة الشائعة</h2>
+        <div class="faq-items">
+          <div class="faq-item">
+            <h4 class="faq-toggle">
+              كيف يمكنني الحجز في أحد مشاريعكم؟ ▼
+            </h4>
+            <p>
+              يمكنك التواصل معنا عبر الهاتف أو ��لبريد الإلكتروني أو واتساب.
+              سيساعدك فريقنا في اختيار الوحدة المناسبة وإتمام إجراءات الحجز.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4 class="faq-toggle">هل توفرون تسهيلات في السداد؟ ▼</h4>
+            <p>
+              نعم، نوفر خطط سداد مرنة وتسهيلات بنكية متعددة لتناسب جميع العملاء.
+              تواصل معنا للمزيد من التفاصيل.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4 class="faq-toggle">كم سعر الوحدات السكنية لديكم؟ ▼</h4>
+            <p>
+              تختلف الأسعار حسب الموقع والمساحة والمرحلة الإنشائية. تصفح
+              مشاريعنا للحصول على أسعار محدثة.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4 class="faq-toggle">
+              هل يمكن زيارة المشاريع قبل الشراء؟ ▼
+            </h4>
+            <p>
+              نعم، نرحب بزيارتك لمشاريعنا. تواصل معنا لتحديد موعد جولة شاملة.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4 class="faq-toggle">ما هي الضمانات التي تقدمونها؟ ▼</h4>
+            <p>
+              نقدم ضمانات شاملة على جودة البناء والتشطيب، مع الالتزام بالجداول
+              الزمنية للتسليم.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <!-- Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/201515124909" class="whatsapp-btn" target="_blank" rel="noopener noreferrer"
+    aria-label="تواصل معنا عبر واتساب">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="assets/js/vendor/toastify.min.js" defer></script>
+  <script type="module" src="assets/js/main.js" defer></script>
+</body>
+
+</html>

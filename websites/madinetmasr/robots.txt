@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /assets/css/vendor/
+Disallow: /assets/js/vendor/
+Disallow: /dashboard/
+Disallow: /confirmation
+Disallow: /confirmation.html
+
+# Allow specific useful bots faster crawling
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+Sitemap: https://madinetmasr-group.com/sitemap.xml

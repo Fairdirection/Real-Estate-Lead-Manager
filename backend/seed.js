@@ -7,8 +7,8 @@ const seedUser = async () => {
     await mongoose.connect(process.env.MONGODB_URI);
     console.log('DB connected for seeding');
 
-    const username = 'adham';
-    const password = 'adham2002';
+    const username = 'hanan';
+    const password = 'hanan2001';
 
     const existingUser = await User.findOne({ username });
     if (existingUser) {

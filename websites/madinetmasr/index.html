@@ -4,331 +4,588 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>مدينة مصر للإسكان والتعمير</title>
-  <link rel="preload" href="assets/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="assets/webfonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="assets/webfonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" as="image" href="assets/images/main-page/hero.webp" fetchpriority="high">
+  <title>شركة مدينة مصر للإسكان والتعمير | MNHD - الموقع الرسمي</title>
+  <meta name="description"
+    content="الموقع الرسمي لشركة مدينة مصر للإسكان والتعمير (MNHD). استثمر في أحدث مشاريعنا العقارية مثل تاج سيتي وسراي بالتجمع الخامس ومدينة المستقبل. 60 عاماً من التميز." />
+  <meta name="keywords"
+    content="مدينة مصر, مدينة نصر للإسكان والتعمير, MNHD, عقارات مصر, مشاريع عقارية بالتقسيط, تاج سيتي, سراي, كمبوندات التجمع الخامس" />
   <link rel="icon" href="assets/images/logo.png.webp" type="image/x-icon" />
-  <link rel="stylesheet" href="assets/css/vendor/all.min.css" />
-  <link rel="stylesheet" href="assets/css/vendor/toastify.min.css">
-  <link rel="stylesheet" href="assets/css/vendor/google-fonts.css">
+
+  <!-- Open Graph & Social Meta Tags -->
+  <meta property="og:title" content="شركة مدينة مصر للإسكان والتعمير | MNHD" />
+  <meta property="og:description"
+    content="تطور شركة مدينة مصر أهم المشاريع العقارية كتاج سيتي وسراي. امتلك وحدتك الآن بمقدم يبدأ من 10% وتسهيلات تصل إلى 10 سنوات." />
+  <meta property="og:image" content="https://madinetmasr-group.com/assets/images/logo.png.webp" />
+  <meta property="og:url" content="https://madinetmasr-group.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="مدينة مصر للإسكان والتعمير" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="شركة مدينة مصر للإسكان والتعمير | MNHD" />
+  <meta name="twitter:description" content="اكتشف أجدد مشاريع التطوير العقاري في مصر من MNHD." />
+
+  <!-- Canonical & Language -->
+  <link rel="canonical" href="https://madinetmasr-group.com/" />
+  <link rel="alternate" hreflang="ar-eg" href="https://madinetmasr-group.com/" />
+
+  <!-- Performance Preloads -->
+  <link rel="preload" href="assets/css/vendor/google-fonts.min.css" as="style" />
+  <link rel="preload" href="assets/css/style.css" as="style" />
+  <link rel="preload" as="image" href="assets/images/main-page/hero.webp" fetchpriority="high" />
+
+  <!-- Schema.org Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "شركة مدينة مصر للإسكان والتعمير",
+    "url": "https://madinetmasr-group.com/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "{search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "شركة مدينة مصر للإسكان والتعمير",
+    "alternateName": "MNHD",
+    "url": "https://madinetmasr-group.com/",
+    "logo": "https://madinetmasr-group.com/assets/images/logo.png.webp",
+    "image": "https://madinetmasr-group.com/assets/images/logo.png.webp",
+    "description": "تعد شركة مدينة مصر للإسكان والتعمير من كبرى الشركات العقارية في مصر المعروفة بالخبرات العالية في مجال العقارات منذ أن تأسست عام 1959.",
+    "telephone": "+201515124909",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "شارع النيل",
+      "addressLocality": "القاهرة",
+      "addressCountry": "EG"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "أهم مشاريع مدينة مصر",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "RealEstateListing",
+          "name": "مشروع سراي القاهرة الجديدة",
+          "url": "https://madinetmasr-group.com/sarai"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "RealEstateListing",
+          "name": "مشروع تاج سيتي",
+          "url": "https://madinetmasr-group.com/taj-city"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "RealEstateListing",
+          "name": "ذا بتروفلي المستقبل سيتي",
+          "url": "https://madinetmasr-group.com/petrofly"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "RealEstateListing",
+          "name": "مشروع تلالا نيو هليوبوليس",
+          "url": "https://madinetmasr-group.com/talala"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print"
+    onload="this.media='all'" />
+  <link rel="stylesheet" href="assets/css/vendor/toastify.min.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="assets/css/vendor/google-fonts.min.css" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    /* Custom Dropdown Container */
+    .custom-dropdown-container {
+      position: relative;
+      width: 100%;
+    }
+    .custom-dropdown-selected {
+      display: flex;
+      align-items: center;
+      padding: 14px 18px;
+      background: var(--white);
+      border: 2px solid var(--gray-border, #e5e7eb);
+      border-radius: 8px; /* matching input */
+      cursor: pointer;
+      color: var(--gray-text);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 8px rgba(0, 61, 122, 0.04);
+    }
+    .custom-dropdown-selected i.main-icon {
+      margin-left: 10px; /* For RTL */
+      color: var(--primary-accent);
+      font-size: 1.1rem;
+    }
+    .custom-dropdown-selected .dropdown-arrow {
+      margin-right: auto; /* Push to left in RTL */
+      transition: transform 0.3s ease;
+      font-size: 0.9rem;
+      color: var(--primary-accent);
+    }
+    .custom-dropdown-selected.active {
+      border-color: var(--primary-accent);
+      box-shadow: 0 0 0 3px rgba(166, 53, 69, 0.10);
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+    .custom-dropdown-selected.active .dropdown-arrow {
+      transform: rotate(180deg);
+    }
+    .custom-dropdown-selected.has-value {
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+    .custom-dropdown-options {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--white);
+      border: 2px solid var(--primary-accent);
+      border-top: none;
+      border-bottom-left-radius: 8px;
+      border-bottom-right-radius: 8px;
+      box-shadow: 0 8px 24px rgba(0, 61, 122, 0.15);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-5px);
+      transition: all 0.3s ease;
+      z-index: 100;
+      max-height: 250px;
+      overflow-y: auto;
+    }
+    .custom-dropdown-options.active {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .custom-dropdown-option {
+      display: flex;
+      align-items: center;
+      padding: 12px 18px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--primary-dark);
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+      border-bottom: 1px solid #f9f9f9;
+    }
+    .custom-dropdown-option:last-child {
+      border-bottom: none;
+    }
+    .custom-dropdown-option i {
+      margin-left: 10px;
+      color: var(--gray-text);
+      font-size: 1.1rem;
+      transition: color 0.2s ease;
+      width: 24px;
+      text-align: center;
+    }
+    .custom-dropdown-option:hover {
+      background: rgba(166, 53, 69, 0.05);
+      color: var(--primary-accent);
+    }
+    .custom-dropdown-option:hover i {
+      color: var(--primary-accent);
+    }
+    .budget-section.invalid .custom-dropdown-selected {
+      border-color: #ff5f6d;
+      box-shadow: 0 0 0 3px rgba(255, 95, 109, 0.15);
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17971576405"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'AW-17971576405');
+  </script>
 </head>
 
 <body>
   <!-- Header injected by main.js -->
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-background"></div>
-    <div class="hero-overlay"></div>
-    <div class="container">
-      <div class="hero-content">
-        <div class="contact-form-box">
-          <label>اسمك</label>
-          <input type="text" placeholder="أدخل اسمك" class="form-input" required />
-          <label>رقم الهاتف</label>
-          <div class="phone-input-wrapper">
-            <select class="phone-code">
-              <option value="+20" selected>🇪🇬 +20</option>
-              <option value="+971">🇦🇪 +971</option>
-              <option value="+966">🇸🇦 +966</option>
-              <option value="+965">🇰🇼 +965</option>
-              <option value="+974">🇶🇦 +974</option>
-              <option value="+968">🇴🇲 +968</option>
-              <option value="+973">🇧🇭 +973</option>
-              <option value="+962">🇯🇴 +962</option>
-              <option value="+961">🇱🇧 +961</option>
-              <option value="+963">🇸🇾 +963</option>
-              <option value="+964">🇮🇶 +964</option>
-              <option value="+967">🇾🇪 +967</option>
-              <option value="+249">🇸🇩 +249</option>
-              <option value="+218">🇱🇾 +218</option>
-              <option value="+216">🇹🇳 +216</option>
-              <option value="+213">🇩🇿 +213</option>
-              <option value="+212">🇲🇦 +212</option>
-              <option value="+1">🇺🇸 +1</option>
-              <option value="+44">🇬🇧 +44</option>
-              <option value="+33">🇫🇷 +33</option>
-              <option value="+49">🇩🇪 +49</option>
-              <option value="+39">🇮🇹 +39</option>
-              <option value="+34">🇪🇸 +34</option>
-            </select>
-            <input type="tel" placeholder="رقم الهاتف" class="phone-input" required />
-          </div>
-          <button class="btn-submit" aria-label="إرسال البيانات">
-            إرسال
-          </button>
-        </div>
-        <div class="hero-text">
-          <h2>شركة مدينة مصر للإسكان والتعمير</h2>
-          <p>
-            شركة مدينة مصر للإسكان والتعمير الرائدة في المجال العقاري داخل
-            جمهورية مصر العربية، والتي تعد واحدة من أشهر الشركات العقارية
-            ولذلك لما تملكه من خبرات عقارية طويلة ظهرت في المشاريع العقارية
-            التي قامت ببنائها منذ نشأتها عام 1959 ميلاديا.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Company Info Section -->
-  <section class="company-info-section">
-    <div class="container">
-      <div class="company-info-grid">
-        <div class="company-info-content">
-          <h2>شركة مدينة مصر للإسكان والتعمير</h2>
-          <p>
-            تعد شركة مدينة مصر للإسكان والتعمير من كبرى الشركات العقارية في
-            مصر المعروفة بالخبرات العالية في مجال العقارات منذ أن تأسست عام
-            1959 م وانطلقت في رحلتها لتطوير 5.4 مليون متر مربع من الأراضي، وقد
-            كانت رحلة ناجحة للغاية وذلك لقيام الشركة بتطوير المشاريع الرئيسية
-            على مدار سنوات لتلبية احتياجات ملايين المصريين..
-          </p>
-          <a href="pages/contact.html" class="contact-btn">تواصل معنا</a>
-        </div>
-        <div class="company-info-logo">
-          <img src="assets/images/image.png" alt="MNHD Logo" width="200" height="200" />
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Development Section -->
-  <section class="development-section">
-    <div class="container">
-      <div class="development-grid">
-        <div class="development-carousel">
-          <div class="carousel-container">
-            <button class="carousel-btn prev-btn"><i class="fa-solid fa-chevron-right"></i></button>
-            <div class="carousel-images">
-              <img src="assets/images/main-page/carousel_1.webp" alt="Property" class="carousel-image active" />
-              <img src="assets/images/main-page/carousel_2.webp" alt="Property" class="carousel-image" />
-              <img src="assets/images/main-page/carousel-3.webp" alt="Property" class="carousel-image" />
-              <img src="assets/images/main-page/carousel-4.webp" alt="Property" class="carousel-image" />
-              <img src="assets/images/main-page/carousel-5.webp" alt="Property" class="carousel-image" />
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-background"></div>
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="contact-form-box">
+            
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="hero_name">اسمك</label>
+                <input type="text" id="hero_name" placeholder="أدخل اسمك" class="form-input" required aria-label="أدخل اسمك" />
+              </div>
+              <div class="form-group">
+                <label for="hero_phone">رقم الهاتف</label>
+                <div class="phone-input-wrapper">
+                  <select class="phone-code" aria-label="رمز الدولة" id="hero_code">
+                    <option value="+20" selected>🇪🇬 +20</option>
+                    <option value="+971">🇦🇪 +971</option>
+                    <option value="+966">🇸🇦 +966</option>
+                    <option value="+965">🇰🇼 +965</option>
+                  </select>
+                  <input type="tel" id="hero_phone" placeholder="رقم الهاتف" class="phone-input" required aria-label="رقم الهاتف" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="hero_unit">نوع الوحدة</label>
+                <div class="custom-dropdown-container">
+                  <div class="custom-dropdown-selected">
+                    <i class="fa-solid fa-home main-icon"></i>
+                    <span class="selected-text">اختر نوع الوحدة</span>
+                    <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                  </div>
+                  <div class="custom-dropdown-options">
+                    <div class="custom-dropdown-option" data-value="شقة"><i class="fa-regular fa-building"></i> شقة سكنية</div>
+                    <div class="custom-dropdown-option" data-value="فيلا"><i class="fa-solid fa-house-chimney"></i> فيلا مستقلة</div>
+                    <div class="custom-dropdown-option" data-value="دوبلكس"><i class="fa-solid fa-layer-group"></i> دوبلكس</div>
+                  </div>
+                  <input type="hidden" class="unit-input" name="hero_unit" value="" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="hero_budget">الميزانية</label>
+                <div class="custom-dropdown-container">
+                  <div class="custom-dropdown-selected">
+                    <i class="fa-solid fa-wallet main-icon"></i>
+                    <span class="selected-text">اختر ميزانيتك</span>
+                    <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                  </div>
+                  <div class="custom-dropdown-options">
+                    <div class="custom-dropdown-option" data-value="5-10"><i class="fa-solid fa-house"></i> 5 - 10 مليون</div>
+                    <div class="custom-dropdown-option" data-value="10-15"><i class="fa-solid fa-house-chimney-window"></i> 10 - 15 مليون</div>
+                    <div class="custom-dropdown-option" data-value="15-20"><i class="fa-solid fa-building"></i> 15 - 20 مليون</div>
+                  </div>
+                  <input type="hidden" class="budget-input" name="hero_budget" value="" required>
+                </div>
+              </div>
             </div>
-            <button class="carousel-btn next-btn"><i class="fa-solid fa-chevron-left"></i></button>
-          </div>
-          <div class="carousel-dots">
-            <span class="dot active"></span>
-            <span class="dot"></span>
-            <span class="dot"></span>
-            <span class="dot"></span>
-            <span class="dot"></span>
-          </div>
-          <button class="book-now-btn" aria-label="احجز وحدتك الآن" onclick="window.location.href='pages/contact.html'">
-            احجز وحدتك الآن
-          </button>
-        </div>
-
-        <div class="development-content">
-          <h2>تطوير شركة مدينة مصر للإسكان والتعمير</h2>
-
-          <div class="info-box">
-            <p>
-              مدينة مصر للإسكان والتعمير (MNHD) واحدة من الشركات الرائدة في
-              مجال تطوير المجتمعات العمرانية في مصر لأكثر من 60 عامًا وتواصل
-              التزامها بالتميز والرقي.
-            </p>
-          </div>
-
-          <div class="info-box highlighted">
-            <div class="badge-icon">🏆</div>
-            <p>
-              كما شهدت شركة MNHD للإسكان والتعمير تغيرًا جذريًا في عام 2006
-              ميلاديًا وذلك بعد أن استحوذت شركة بلتون على النسبة الأكبر من
-              الشركة، حيث تصاعدت أسهم شركة بلتون نحو الشركة 30.88 % وقد أدى
-              ذلك إلى قيام الشركة بإعادة تشكيل مجلس إدارتها مرة أخرى، وتعيين
-              موظفين جدد يتمتعون بخبرة ومعرفة واسعة في مجال العقارات، ومهندسين
-              محترفين في جميع القطاعات العقارية.
-            </p>
-          </div>
-
-          <div class="info-box highlighted">
-            <div class="badge-icon">🏆</div>
-            <p>
-              وتستمر شركة MNHD للإسكان والتعمير حتى عامنا هذا 2022 في إنشاء
-              الوحدات المعمارية بأساليب فريدة تلائم العصور وتطورها. لديها
-              القدرة على تنفيذ التصميمات الحديثة والكلاسيكية في آن واحد وطرحها
-              في السوق العقاري بتسهيل في السداد وأسعار مناسبة أيضًا.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Featured Projects -->
-  <section class="projects-section">
-    <div class="container">
-      <h2 class="section-title">
-        مشاريع شركة مدينة مصر MNHD للإسكان والتعمير
-      </h2>
-
-      <div class="projects-grid">
-        <!-- Sarai -->
-        <div class="project-card">
-          <div class="project-image-wrapper">
-            <div class="project-image" style="background-image: url('assets/images/sarai/sarai01.jpeg')"></div>
-            <div class="project-badge">سكني</div>
-          </div>
-          <div class="project-info">
-            <div class="project-category">التجمع الخامس</div>
-            <h3>مشروع سراي القاهرة الجديدة</h3>
-            <p class="location"><i class="fas fa-map-marker-alt"></i> طريق السويس - المستقبل سيتي</p>
-            <div class="project-footer">
-              <p class="price">من 8,000,000 ج.م</p>
-              <a href="pages/project-details.html?id=sarai" class="project-details-btn">عرض التفاصيل</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Taj City -->
-        <div class="project-card">
-          <div class="project-image-wrapper">
-            <div class="project-image" style="background-image: url('assets/images/taj-city/taj_city-card.avif')">
-            </div>
-            <div class="project-badge">الأكثر طلباً</div>
-          </div>
-          <div class="project-info">
-            <div class="project-category">القاهرة الجديدة</div>
-            <h3>مشروع تاج سيتي</h3>
-            <p class="location"><i class="fas fa-map-marker-alt"></i> التجمع الخامس - أمام المطار</p>
-            <div class="project-footer">
-              <p class="price">من 8,500,000 ج.م</p>
-              <a href="pages/project-details.html?id=taj-city" class="project-details-btn">عرض التفاصيل</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Petrofly -->
-        <div class="project-card">
-          <div class="project-image-wrapper">
-            <div class="project-image" style="background-image: url('assets/images//petrofly/bitrovaly.webp')"></div>
-            <div class="project-badge">جديد</div>
-          </div>
-          <div class="project-info">
-            <div class="project-category">مدينة المستقبل</div>
-            <h3>ذا بتروفلي المستقبل سيتي</h3>
-            <p class="location"><i class="fas fa-map-marker-alt"></i> مدينة المستقبل - القاهرة الجديدة</p>
-            <div class="project-footer">
-              <p class="price">تواصل للمساحات</p>
-              <a href="pages/project-details.html?id=petrofly" class="project-details-btn">عرض التفاصيل</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Talala -->
-        <div class="project-card">
-          <div class="project-image-wrapper">
-            <div class="project-image" style="background-image: url('assets/images/talal/talal.webp')"></div>
-            <div class="project-badge">أحدث المشاريع</div>
-          </div>
-          <div class="project-info">
-            <div class="project-category">نيو هليوبوليس</div>
-            <h3>مشروع تلالا نيو هليوبوليس</h3>
-            <p class="location"><i class="fas fa-map-marker-alt"></i> نيو هليوبوليس - شرق القاهرة</p>
-            <div class="project-footer">
-              <p class="price">أنظمة سداد مرنة</p>
-              <a href="pages/project-details.html?id=talala" class="project-details-btn">عرض التفاصيل</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="projects-description">
-        <p>
-          قامت شركة MNHD Development بعديد من المشروعات العقارية الاستثمارية
-          التي أنشأتها شركة MNHD للإسكان والتعمير في القاهرة الجديدة، وقامت
-          بتأنيها بتصميمات متنوعة لكل الوحدات منها الوحدات السكنية والتجارية
-          والإدارية.
-        </p>
-        <p>
-          كل ذلك ساعد الأشخاص على الاستثمار في السوق العقاري المصري بأقل
-          الأسعار والرسوم، وشجع المستثمرين على شراء الوحدات فيه، والآن سأوفر
-          لكم أهم المعلومات عن هذه المشاريع.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Services Section -->
-  <section class="taj-city-section">
-    <div class="container">
-      <div class="taj-city-grid">
-        <div class="taj-city-carousel-wrapper">
-          <div class="taj-carousel-container">
-            <button class="taj-carousel-btn taj-prev-btn"><i class="fa-solid fa-chevron-right"></i></button>
-            <div class="taj-carousel-images">
-              <img src="assets/images/main-page/main-taj.jpg" alt="Taj City Map" class="taj-carousel-image active"
-                width="180" height="120" />
-              <img src="assets/images/main-page/main-taj2.jpg" alt="Taj City Map" class="taj-carousel-image" width="180"
-                height="120" />
-              <img src="assets/images/main-page/main-taj3.jpg" alt="Taj City Map" class="taj-carousel-image" width="180"
-                height="120" />
-            </div>
-            <button class="taj-carousel-btn taj-next-btn"><i class="fa-solid fa-chevron-left"></i></button>
-          </div>
-          <div class="taj-carousel-dots">
-            <span class="taj-dot active"></span>
-            <span class="taj-dot"></span>
-            <span class="taj-dot"></span>
-          </div>
-        </div>
-
-        <div class="taj-city-content-wrapper">
-          <div class="taj-city-content-card">
-            <h2 class="taj-heading">مشروع تاج سيتي<br /><span>القاهرة الجديدة</span></h2>
-            <div class="taj-divider"></div>
-            <p class="taj-main-text">
-              يعد تاج سيتي من أشهر المشروعات السكنية التي أنشأتها شركة مدينة مصر
-              للإسكان والتعمير في القاهرة الجديدة، ويقع على طريق السويس وبجانبه
-              الطريق الدائري في مقابل مطار القاهرة الدولي وبالقرب من قلب القاهرة
-              ومعظم الخدمات التي تحيط فيه. ويربط التجمع الخامس بمدينة مصر وهذا
-              الأمر فشجع كثيرًا لشرائك فيه لأنك ستكون قريب من جميع المناطق
-              الحيوية في مدينة القاهرة.
-            </p>
-
-            <ul class="taj-features-list">
-              <li>
-                <div class="icon-circle"><i class="fa-solid fa-leaf"></i></div>
-                <p>
-                  بتصميم مساحته 3.4 مليون متر مربع (900 فدان)، تم تخصيص جزء كبير
-                  للمساحات الخضراء والخدمات لتوفير أقصى درجات الاستجمام.
-                </p>
-              </li>
-              <li>
-                <div class="icon-circle"><i class="fa-solid fa-building-user"></i></div>
-                <p>
-                  فئات استثمارية متنوعة تشمل وحدات سكنية وتجارية وإدارية
-                  بمختلف المساحات لتلائم جميع المستثمرين.
-                </p>
-              </li>
-            </ul>
-
-            <button class="taj-more-btn-v2" aria-label="اكتشف تفاصيل المشروع">
-              <span>اكتشف تفاصيل المشروع</span>
-              <i class="fa-solid fa-arrow-left"></i>
+            <button class="btn-submit" aria-label="إرسال البيانات">
+              إرسال
             </button>
           </div>
+          <div class="hero-text">
+            <h1 class="sr-only">شركة مدينة مصر للإسكان والتعمير | MNHD</h1>
+            <h2>شركة مدينة مصر للإسكان والتعمير</h2>
+            <p>
+              شركة مدينة مصر للإسكان والتعمير الرائدة في المجال العقاري داخل
+              جمهورية مصر العربية، والتي تعد واحدة من أشهر الشركات العقارية
+              ولذلك لما تملكه من خبرات عقارية طويلة ظهرت في المشاريع العقارية
+              التي قامت ببنائها منذ نشأتها عام 1959 ميلاديا.
+            </p>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- Company Info Section -->
+    <section class="company-info-section">
+      <div class="container">
+        <div class="company-info-grid">
+          <div class="company-info-content">
+            <h2>شركة مدينة مصر للإسكان والتعمير</h2>
+            <p>
+              تعد شركة مدينة مصر للإسكان والتعمير من كبرى الشركات العقارية في
+              مصر المعروفة بالخبرات العالية في مجال العقارات منذ أن تأسست عام
+              1959 م وانطلقت في رحلتها لتطوير 5.4 مليون متر مربع من الأراضي، وقد
+              كانت رحلة ناجحة للغاية وذلك لقيام الشركة بتطوير المشاريع الرئيسية
+              على مدار سنوات لتلبية احتياجات ملايين المصريين..
+            </p>
+            <a href="contact.html" class="contact-btn">تواصل معنا</a>
+          </div>
+          <div class="company-info-logo">
+            <img src="assets/images/image.png" alt="MNHD Logo شركة مدينة مصر للإسكان والتعمير" width="200" height="200"
+              loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Development Section -->
+    <section class="development-section">
+      <div class="container">
+        <div class="development-grid">
+          <div class="development-carousel">
+            <div class="carousel-container">
+              <button class="carousel-btn prev-btn" aria-label="الصورة السابقة"><i
+                  class="fa-solid fa-chevron-right"></i></button>
+              <div class="carousel-images">
+                <img src="assets/images/main-page/carousel_1.webp" alt="تطوير مشروع مدينة مصر"
+                  class="carousel-image active" width="800" height="400" loading="lazy" />
+                <img src="assets/images/main-page/carousel_2.webp" alt="وحدات سكنية لشركة MNHD" class="carousel-image"
+                  width="800" height="400" loading="lazy" />
+                <img src="assets/images/main-page/carousel-3.webp" alt="المشاريع العقارية مدينة مصر"
+                  class="carousel-image" width="800" height="400" loading="lazy" />
+                <img src="assets/images/main-page/carousel-4.webp" alt="تطوير عمراني مدينة مصر" class="carousel-image"
+                  width="800" height="400" loading="lazy" />
+                <img src="assets/images/main-page/carousel-5.webp" alt="استثمار عقاري MNHD" class="carousel-image"
+                  width="800" height="400" loading="lazy" />
+              </div>
+              <button class="carousel-btn next-btn" aria-label="الصورة التالية"><i
+                  class="fa-solid fa-chevron-left"></i></button>
+            </div>
+            <div class="carousel-dots">
+              <span class="dot active" role="button" tabindex="0" aria-label="شريحة 1"></span>
+              <span class="dot" role="button" tabindex="0" aria-label="شريحة 2"></span>
+              <span class="dot" role="button" tabindex="0" aria-label="شريحة 3"></span>
+              <span class="dot" role="button" tabindex="0" aria-label="شريحة 4"></span>
+              <span class="dot" role="button" tabindex="0" aria-label="شريحة 5"></span>
+            </div>
+            <button class="book-now-btn" aria-label="احجز وحدتك الآن" onclick="window.location.href='contact.html'">
+              احجز وحدتك الآن
+            </button>
+          </div>
+
+          <div class="development-content">
+            <h2>تطوير شركة مدينة مصر للإسكان والتعمير</h2>
+
+            <div class="info-box">
+              <p>
+                مدينة مصر للإسكان والتعمير (MNHD) واحدة من الشركات الرائدة في
+                مجال تطوير المجتمعات العمرانية في مصر لأكثر من 60 عامًا وتواصل
+                التزامها بالتميز والرقي.
+              </p>
+            </div>
+
+            <div class="info-box highlighted">
+              <div class="badge-icon">🏆</div>
+              <p>
+                كما شهدت شركة MNHD للإسكان والتعمير تغيرًا جذريًا في عام 2006
+                ميلاديًا وذلك بعد أن استحوذت شركة بلتون على النسبة الأكبر من
+                الشركة، حيث تصاعدت أسهم شركة بلتون نحو الشركة 30.88 % وقد أدى
+                ذلك إلى قيام الشركة بإعادة تشكيل مجلس إدارتها مرة أخرى، وتعيين
+                موظفين جدد يتمتعون بخبرة ومعرفة واسعة في مجال العقارات، ومهندسين
+                محترفين في جميع القطاعات العقارية.
+              </p>
+            </div>
+
+            <div class="info-box highlighted">
+              <div class="badge-icon">🏆</div>
+              <p>
+                وتستمر شركة MNHD للإسكان والتعمير حتى عامنا هذا 2022 في إنشاء
+                الوحدات المعمارية بأساليب فريدة تلائم العصور وتطورها. لديها
+                القدرة على تنفيذ التصميمات الحديثة والكلاسيكية في آن واحد وطرحها
+                في السوق العقاري بتسهيل في السداد وأسعار مناسبة أيضًا.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="projects-section">
+      <div class="container">
+        <h2 class="section-title">
+          مشاريع شركة مدينة مصر MNHD للإسكان والتعمير
+        </h2>
+
+        <div class="projects-grid">
+          <!-- Sarai -->
+          <div class="project-card">
+            <div class="project-image-wrapper">
+              <div class="project-image" style="background-image: url('assets/images/sarai/sarai01.jpeg')"></div>
+              <div class="project-badge">سكني</div>
+            </div>
+            <div class="project-info">
+              <div class="project-category">التجمع الخامس</div>
+              <h3>مشروع سراي القاهرة الجديدة</h3>
+              <p class="location"><i class="fa-solid fa-location-dot"></i> طريق السويس - المستقبل سيتي</p>
+              <div class="project-footer">
+                <p class="price">من 8,000,000 ج.م</p>
+                <a href="/sarai" class="project-details-btn" aria-label="عرض تفاصيل مشروع سراي القاهرة الجديدة">عرض
+                  التفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Taj City -->
+          <div class="project-card">
+            <div class="project-image-wrapper">
+              <div class="project-image" style="background-image: url('assets/images/taj-city/taj_city-card.avif')"
+                title="مشروع تاج سيتي">
+              </div>
+              <div class="project-badge">الأكثر طلباً</div>
+            </div>
+            <div class="project-info">
+              <div class="project-category">القاهرة الجديدة</div>
+              <h3>مشروع تاج سيتي</h3>
+              <p class="location"><i class="fa-solid fa-location-dot"></i> التجمع الخامس - أمام المطار</p>
+              <div class="project-footer">
+                <p class="price">من 8,500,000 ج.م</p>
+                <a href="/taj-city" class="project-details-btn" aria-label="عرض تفاصيل مشروع تاج سيتي">عرض التفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Petrofly -->
+          <div class="project-card">
+            <div class="project-image-wrapper">
+              <div class="project-image" style="background-image: url('assets/images/petrofly/bitrovaly.webp')"
+                title="مشروع بتروفلي"></div>
+              <div class="project-badge">جديد</div>
+            </div>
+            <div class="project-info">
+              <div class="project-category">مدينة المستقبل</div>
+              <h3>ذا بتروفلي المستقبل سيتي</h3>
+              <p class="location"><i class="fa-solid fa-location-dot"></i> مدينة المستقبل - القاهرة الجديدة</p>
+              <div class="project-footer">
+                <p class="price">تواصل للمساحات</p>
+                <a href="/petrofly" class="project-details-btn" aria-label="عرض تفاصيل ذا بتروفلي المستقبل سيتي">عرض
+                  التفاصيل</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Talala -->
+          <div class="project-card">
+            <div class="project-image-wrapper">
+              <div class="project-image" style="background-image: url('assets/images/talal/talal.webp')"
+                title="مشروع تلالا"></div>
+              <div class="project-badge">أحدث المشاريع</div>
+            </div>
+            <div class="project-info">
+              <div class="project-category">نيو هليوبوليس</div>
+              <h3>مشروع تلالا نيو هليوبوليس</h3>
+              <p class="location"><i class="fa-solid fa-location-dot"></i> نيو هليوبوليس - شرق القاهرة</p>
+              <div class="project-footer">
+                <p class="price">أنظمة سداد مرنة</p>
+                <a href="/talala" class="project-details-btn" aria-label="عرض تفاصيل مشروع تلالا نيو هليوبوليس">عرض
+                  التفاصيل</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-description">
+          <p>
+            قامت شركة MNHD Development بعديد من المشروعات العقارية الاستثمارية
+            التي أنشأتها شركة MNHD للإسكان والتعمير في القاهرة الجديدة، وقامت
+            بتأنيها بتصميمات متنوعة لكل الوحدات منها الوحدات السكنية والتجارية
+            والإدارية.
+          </p>
+          <p>
+            كل ذلك ساعد الأشخاص على الاستثمار في السوق العقاري المصري بأقل
+            الأسعار والرسوم، وشجع المستثمرين على شراء الوحدات فيه، والآن سأوفر
+            لكم أهم المعلومات عن هذه المشاريع.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="taj-city-section">
+      <div class="container">
+        <div class="taj-city-grid">
+          <div class="taj-city-carousel-wrapper">
+            <div class="taj-carousel-container">
+              <button class="taj-carousel-btn taj-prev-btn" aria-label="الصورة السابقة"><i
+                  class="fa-solid fa-chevron-right"></i></button>
+              <div class="taj-carousel-images">
+                <img src="assets/images/main-page/main-taj.jpg" alt="Taj City Map - مشروع تاج سيتي"
+                  class="taj-carousel-image active" width="180" height="120" loading="lazy" />
+                <img src="assets/images/main-page/main-taj2.jpg" alt="خريطة تاج سيتي التجمع الخامس"
+                  class="taj-carousel-image" width="180" height="120" loading="lazy" />
+                <img src="assets/images/main-page/main-taj3.jpg" alt="وحدات تاج سيتي السكنية" class="taj-carousel-image"
+                  width="180" height="120" loading="lazy" />
+              </div>
+              <button class="taj-carousel-btn taj-next-btn" aria-label="الصورة التالية"><i
+                  class="fa-solid fa-chevron-left"></i></button>
+            </div>
+            <div class="taj-carousel-dots">
+              <span class="taj-dot active" role="button" tabindex="0" aria-label="نقطة تاج سيتي 1"></span>
+              <span class="taj-dot" role="button" tabindex="0" aria-label="نقطة تاج سيتي 2"></span>
+              <span class="taj-dot" role="button" tabindex="0" aria-label="نقطة تاج سيتي 3"></span>
+            </div>
+          </div>
+
+          <div class="taj-city-content-wrapper">
+            <div class="taj-city-content-card">
+              <h2 class="taj-heading">مشروع تاج سيتي<br /><span>القاهرة الجديدة</span></h2>
+              <div class="taj-divider"></div>
+              <p class="taj-main-text">
+                يعد تاج سيتي من أشهر المشروعات السكنية التي أنشأتها شركة مدينة مصر
+                للإسكان والتعمير في القاهرة الجديدة، ويقع على طريق السويس وبجانبه
+                الطريق الدائري في مقابل مطار القاهرة الدولي وبالقرب من قلب القاهرة
+                ومعظم الخدمات التي تحيط فيه. ويربط التجمع الخامس بمدينة مصر وهذا
+                الأمر فشجع كثيرًا لشرائك فيه لأنك ستكون قريب من جميع المناطق
+                الحيوية في مدينة القاهرة.
+              </p>
+
+              <ul class="taj-features-list">
+                <li>
+                  <div class="icon-circle"><i class="fa-solid fa-leaf"></i></div>
+                  <p>
+                    بتصميم مساحته 3.4 مليون متر مربع (900 فدان)، تم تخصيص جزء كبير
+                    للمساحات الخضراء والخدمات لتوفير أقصى درجات الاستجمام.
+                  </p>
+                </li>
+                <li>
+                  <div class="icon-circle"><i class="fa-solid fa-building-user"></i></div>
+                  <p>
+                    فئات استثمارية متنوعة تشمل وحدات سكنية وتجارية وإدارية
+                    بمختلف المساحات لتلائم جميع المستثمرين.
+                  </p>
+                </li>
+              </ul>
+
+              <button class="taj-more-btn-v2" aria-label="اكتشف تفاصيل المشروع"
+                onclick="window.location.href='/taj-city'">
+                <span>اكتشف تفاصيل المشروع</span>
+                <i class="fa-solid fa-arrow-left"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main> <!-- /main semantic tag -->
 
   <!-- Footer injected by main.js -->
 
   <!-- WhatsApp Button -->
-  <a href="https://wa.me/201001234567" class="whatsapp-btn" target="_blank" rel="noopener noreferrer"
+  <a href="https://wa.me/201515124909" class="whatsapp-btn" target="_blank" rel="noopener noreferrer"
     aria-label="تواصل معنا عبر واتساب" style="color: white">
     <i class="fab fa-whatsapp"></i>
   </a>
 
-  <script type="text/javascript" src="assets/js/vendor/toastify.min.js"></script>
-  <script type="module" src="assets/js/main.js"></script>
+  <script src="assets/js/vendor/toastify.min.js" defer></script>
+  <script type="module" src="assets/js/main.js" defer></script>
 </body>
 
 </html>

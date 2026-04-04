@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فيلا فاخرة، إعمار | رأس الحكمة محفظة النخبة</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0B1B3D',
+                            darker: '#060F25',
+                            gold: '#C5A365',
+                            turquoise: '#2BAEBC',
+                            sky: '#E0F2FE',
+                            sand: '#E8DCC2',
+                            muted: '#A3B8CC'
+                        }
+                    },
+                    fontFamily: { sans: ['Cairo', 'sans-serif'], serif: ['Amiri', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../../assets/css/custom.css">
+</head>
+<body class="bg-brand-dark text-white font-sans antialiased overflow-x-hidden pt-24">
+
+    <!-- Header (Solid Dark) -->
+    <header class="fixed top-0 w-full z-50 py-6 bg-brand-darker border-b border-white/5 transition-all">
+        <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <a href="../index.html" class="flex items-center gap-3">
+                <svg class="w-6 h-6 text-brand-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="square" stroke-width="1.5" d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h3m10-11v10a1 1 0 01-1 1h-3m-6 0V11a1 1 0 011-1h2a1 1 0 011 1v9"/></svg>
+                <span class="font-serif font-bold text-xl tracking-wide text-white">رأس الحكمة</span>
+            </a>
+            <a href="../en/properties/property-template.html" class="flex items-center gap-2 text-xs font-serif italic text-brand-gold border border-brand-gold/30 px-3 py-1 hover:bg-brand-gold/10 transition-colors">EN</a>
+        </div>
+    </header>
+
+    <!-- Property Gallery - Bento Style -->
+    <section class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 reveal">
+        <div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[50vh] min-h-[500px]">
+            <div class="md:col-span-3 row-span-2 relative group overflow-hidden bg-brand-darker">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Main View">
+            </div>
+            <div class="relative group overflow-hidden bg-brand-darker">
+                <img src="https://images.unsplash.com/photo-1613490908592-ca4b961c0287?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Detail 1">
+            </div>
+            <div class="relative group overflow-hidden bg-brand-darker">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-80" alt="Detail 2">
+                <div class="absolute inset-0 flex items-center justify-center bg-brand-darker/40 group-hover:bg-brand-darker/20 transition-colors cursor-pointer">
+                    <span class="text-white font-serif tracking-[0.2em] uppercase text-sm border-b border-brand-gold pb-1">+12 صورة</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Split -->
+    <section class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="flex flex-col lg:flex-row gap-16">
+            
+            <!-- Left: Details -->
+            <div class="lg:w-2/3 space-y-16">
+                <!-- Header Info -->
+                <div class="reveal border-b border-white/10 pb-12">
+                    <div class="flex items-center gap-4 mb-6 text-xs font-bold tracking-[0.2em] text-brand-gold uppercase">
+                        <span>إعمار مصر</span>
+                        <span class="w-1 h-1 bg-white/30 rounded-full"></span>
+                        <span>سول رأس الحكمة</span>
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-serif mb-6 leading-tight text-white">فيلا توقيع حصري مطلة على الكريستال لاجون.</h1>
+                    <div class="flex flex-wrap gap-8 text-sm text-brand-sky/70 font-light">
+                        <span class="flex items-center gap-2"><svg class="w-5 h-5 text-brand-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11v10a1 1 0 01-1 1h-3m-6 0V11a1 1 0 011-1h2a1 1 0 011 1v9"/></svg> 5 غرف نوم</span>
+                        <span class="flex items-center gap-2"><svg class="w-5 h-5 text-brand-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-linejoin="miter" stroke-width="1.5" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg> 6 حمامات</span>
+                        <span class="flex items-center gap-2"><svg class="w-5 h-5 text-brand-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg> 450 م² المبانى</span>
+                    </div>
+                </div>
+
+                <!-- Specs Grid -->
+                <div class="reveal">
+                    <h2 class="text-2xl font-serif mb-8 text-white">نظرة عامة على العقار</h2>
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-y-12 gap-x-8 text-sm">
+                        <div class="border-t border-white/5 pt-4">
+                            <span class="text-brand-muted uppercase tracking-widest text-[0.65rem] block mb-2">النوع</span>
+                            <span class="text-white font-serif text-lg">فيلا مستقلة</span>
+                        </div>
+                        <div class="border-t border-white/5 pt-4">
+                            <span class="text-brand-muted uppercase tracking-widest text-[0.65rem] block mb-2">التسليم</span>
+                            <span class="text-white font-serif text-lg">مفروشة بالكامل</span>
+                        </div>
+                        <div class="border-t border-white/5 pt-4">
+                            <span class="text-brand-muted uppercase tracking-widest text-[0.65rem] block mb-2">الاستلام</span>
+                            <span class="text-white font-serif text-lg">الربع الرابع 2026</span>
+                        </div>
+                        <div class="border-t border-white/5 pt-4">
+                            <span class="text-brand-muted uppercase tracking-widest text-[0.65rem] block mb-2">مساحة الأرض</span>
+                            <span class="text-white font-serif text-lg">600 م²</span>
+                        </div>
+                        <div class="border-t border-white/5 pt-4">
+                            <span class="text-brand-muted uppercase tracking-widest text-[0.65rem] block mb-2">المقدم</span>
+                            <span class="text-white font-serif text-lg">5%</span>
+                        </div>
+                        <div class="border-t border-white/5 pt-4">
+                            <span class="text-brand-muted uppercase tracking-widest text-[0.65rem] block mb-2">التقسيط</span>
+                            <span class="text-white font-serif text-lg">على 8 سنوات</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Sticky Form -->
+            <div class="lg:w-1/3">
+                <div class="sticky top-32 bg-brand-darker p-8 border border-white/10 reveal" style="transition-delay: 200ms;">
+                    <p class="text-brand-sky/70 text-sm mb-2 font-light">السعر المبدئي</p>
+                    <p class="text-4xl font-serif text-brand-gold mb-8">25,000,000 ج.م</p>
+                    
+                    <div id="formSuccess" class="hidden text-center py-10">
+                        <svg class="w-12 h-12 text-brand-gold mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-width="1.5" d="M5 13l4 4L19 7"/></svg>
+                        <h3 class="text-xl font-serif text-white mb-2">تم الإرسال بنجاح</h3>
+                        <p class="text-sm text-brand-sky/70">سيتواصل معك خبير عقاري قريباً.</p>
+                    </div>
+
+                    <form id="contactForm" class="space-y-6">
+                        <div class="relative">
+                            <input type="text" id="name" required class="w-full bg-transparent border-b border-white/20 px-0 py-3 text-white placeholder-transparent focus:outline-none focus:border-brand-gold transition-colors peer">
+                            <label for="name" class="absolute right-0 -top-3.5 text-xs text-brand-gold tracking-widest uppercase transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:text-brand-muted peer-placeholder-shown:top-3 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-brand-gold cursor-text">الاسم بالكامل</label>
+                        </div>
+                        <div class="relative">
+                            <input type="tel" id="phone" required class="w-full bg-transparent border-b border-white/20 px-0 py-3 text-white placeholder-transparent focus:outline-none focus:border-brand-gold transition-colors peer" dir="ltr" style="text-align: right;">
+                            <label for="phone" class="absolute right-0 -top-3.5 text-xs text-brand-gold tracking-widest uppercase transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:text-brand-muted peer-placeholder-shown:top-3 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-brand-gold cursor-text">رقم الهاتف (واتساب)</label>
+                        </div>
+                        <button type="submit" class="w-full bg-white text-black font-bold text-sm py-4 mt-4 uppercase tracking-[0.2em] hover:bg-brand-gold hover:text-white transition-colors duration-300">
+                            طلب كتيب التفاصيل
+                        </button>
+                    </form>
+                    
+                    <div class="mt-6 flex justify-center gap-4">
+                        <a href="https://wa.me/201000000000" class="flex-1 border border-white/20 text-center py-3 text-xs tracking-widest text-white hover:border-brand-gold hover:text-brand-gold transition-colors block uppercase">محادثة واتساب</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/forms.js"></script>
+</body>
+</html>

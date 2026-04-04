@@ -1,0 +1,25 @@
+1:                     entry.target.classList.add('revealed');
+2:                 }
+3:             });
+4:         }, observerOptions);
+5: 
+6:         document.querySelectorAll('[data-reveal]').forEach(el => observer.observe(el));
+7: 
+8:         // Mobile Menu
+9:         const mobileToggle = document.getElementById('mobile-toggle');
+10:         const mobileClose = document.getElementById('mobile-close');
+11:         const mobileNav = document.getElementById('mobile-nav');
+12: 
+13:         mobileToggle.addEventListener('click', () => mobileNav.classList.remove('translate-y-full'));
+14:         mobileClose.addEventListener('click', () => mobileNav.classList.add('translate-y-full'));
+15:         document.querySelectorAll('.nav-link').forEach(link => {
+16:             link.addEventListener('click', () => mobileNav.classList.add('translate-y-full'));
+17:         });
+18: 
+19:         // Form Submission Logic
+20:         const heroForm = document.getElementById('hero-form');
+21:         if(heroForm) {
+22:             heroForm.addEventListener('submit', async (e) => {
+23:                 e.preventDefault();
+24:                 const btn = document.getElementById('submit-btn');
+25:                 const status = document.getElementById('form-status');
