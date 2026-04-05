@@ -138,7 +138,8 @@
             border-radius: 50%;
             pointer-events: none;
             z-index: 9999;
-            transition: transform 0.1s ease;
+            opacity: 0;
+            transition: opacity 0.3s ease;
         }
 
         #cursor-outline {
@@ -151,7 +152,8 @@
             border-radius: 50%;
             pointer-events: none;
             z-index: 9998;
-            transition: transform 0.2s ease-out, width 0.3s, height 0.3s, background 0.3s;
+            opacity: 0;
+            transition: opacity 0.3s ease, width 0.3s, height 0.3s, background 0.3s;
         }
 
         .cursor-hover #cursor-outline {
@@ -1104,13 +1106,41 @@
         // Custom Luxury Cursor
         const cursorDot = document.getElementById('cursor-dot');
         const cursorOutline = document.getElementById('cursor-outline');
-        let mouseX = 0, mouseY = 0;
-        let dotX = 0, dotY = 0;
-        let outlineX = 0, outlineY = 0;
+        let mouseX = -100, mouseY = -100;
+        let dotX = -100, dotY = -100;
+        let outlineX = -100, outlineY = -100;
+        let cursorVisible = false;
 
         window.addEventListener('mousemove', (e) => {
             mouseX = e.clientX;
             mouseY = e.clientY;
+            if (!cursorVisible) {
+                cursorVisible = true;
+                dotX = mouseX;
+                dotY = mouseY;
+                outlineX = mouseX;
+                outlineY = mouseY;
+                cursorDot.style.opacity = '1';
+                cursorOutline.style.opacity = '1';
+            }
+        });
+
+        window.addEventListener('mouseleave', () => {
+            cursorDot.style.opacity = '0';
+            cursorOutline.style.opacity = '0';
+            cursorVisible = false;
+        });
+
+        window.addEventListener('mouseenter', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            dotX = mouseX;
+            dotY = mouseY;
+            outlineX = mouseX;
+            outlineY = mouseY;
+            cursorDot.style.opacity = '1';
+            cursorOutline.style.opacity = '1';
+            cursorVisible = true;
         });
 
         function animateCursor() {
@@ -1119,8 +1149,8 @@
             outlineX += (mouseX - outlineX) * 0.1;
             outlineY += (mouseY - outlineY) * 0.1;
 
-            cursorDot.style.transform = `translate(${dotX}px, ${dotY}px)`;
-            cursorOutline.style.transform = `translate(${outlineX}px, ${outlineY}px)`;
+            cursorDot.style.transform = `translate(${dotX - 4}px, ${dotY - 4}px)`;
+            cursorOutline.style.transform = `translate(${outlineX - 20}px, ${outlineY - 20}px)`;
 
             requestAnimationFrame(animateCursor);
         }
